@@ -1,0 +1,1101 @@
+setting,prompt_id,prompt,CLIP,seconds,blank
+g_1,0,A male tennis player in white shorts is playing tennis,22.240205764770508,3.343381772000157,False
+g_1,1,Some children are riding on a mini orange train,20.970237731933594,3.171415453999998,False
+g_1,2,A red double decker bus that is in the middle of the road,23.89765167236328,3.234343691999584,False
+g_1,3,Two airplanes flying in the sky above a black bridge,22.12820053100586,3.2230028809999567,False
+g_1,4,A white bowl of green granny smith apples,20.743640899658203,3.191291817000092,False
+g_1,5,A young man is body surfing and paddling in the water,24.316911697387695,3.2590373779999027,False
+g_1,6,A person in skis flies in the air from doing a trick,24.941810607910156,3.2859832639996966,False
+g_1,7,A crowd of people stand near a man behind a bar with wine bottles on it,28.298906326293945,3.2478733349998947,False
+g_1,8,A man in a shirt and tie motioning with his hand,21.700529098510742,3.314699868000389,False
+g_1,9,A man surfing on a large wave in the ocean,18.485597610473633,3.4079691250003634,False
+g_1,10,A group of people on the sidewalk watching two young children,25.99728012084961,3.3191823859997385,False
+g_1,11,A large golden airplane is on the runway,19.80971336364746,3.3622908639999878,False
+g_1,12,A baseball player holding a bat next to a base,25.69834327697754,3.434630531000039,False
+g_1,13,A women in costume who is talking on a cell phone,21.020946502685547,3.421406356999796,False
+g_1,14,A group of children sitting in the grass with two of them holding a Frisbee,19.773683547973633,3.4675541679998787,False
+g_1,15,A small child stands in the rain with an umbrella,28.14713478088379,3.4447317850003856,False
+g_1,16,An elephant is seen head on amongst other elephants,24.644479751586914,3.41489475499975,False
+g_1,17,A table topped with two wine glasses and a centerpiece,22.102685928344727,3.4494290239999827,False
+g_1,18,Four sided clock up on a black post,13.695340156555176,3.440071233999788,False
+g_1,19,Two people are sitting on chairs talking on at a corner,22.888418197631836,3.3936593779999384,False
+g_1,20,Two young girls petting goats in a pen,25.776458740234375,3.367508769000324,False
+g_1,21,A woman smiling as she walks toward bunches of bananas,26.975690841674805,3.3833479300001272,False
+g_1,22,Many people in a room and using the laptops,20.01730728149414,3.361472070000218,False
+g_1,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",22.817935943603516,3.373712621999857,False
+g_1,24,A group of young males sitting around eating a meal,26.24167823791504,3.311735325999962,False
+g_1,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",19.470722198486328,3.33164214899989,False
+g_1,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,24.834707260131836,3.3755840559997523,False
+g_1,27,A stop sign behind a green chain link fence,27.987390518188477,3.288874226000189,False
+g_1,28,A woman sitting at a table topped with pizza,23.76291275024414,3.306448545999956,False
+g_1,29,A telephone has it receiver replaced with a banana,13.414338111877441,3.276104215000032,False
+g_1,30,A table with two laptops and chairs,21.33784294128418,3.3697988220001207,False
+g_1,31,A person is standing in some water is flying a kite,22.722341537475586,3.324971758999709,False
+g_1,32,A room full of colorful furniture and a tv,21.328271865844727,3.3057509629998094,False
+g_1,33,A long bridge with cars has a train going underneath,25.08551788330078,3.2954355219999343,False
+g_1,34,Close up of sandwich cut with knife and plate,16.29698944091797,3.3054180439999072,False
+g_1,35,City buses on a city street in the dawn hours,25.575328826904297,3.3503308249996735,False
+g_1,36,An image of a stop sign and yield sign,17.92523765563965,3.3225155589998394,False
+g_1,37,A cat and a computer mouse on the ground,20.113672256469727,3.3196355969998876,False
+g_1,38,A woman exercising a brown horse in a riding ring,25.076488494873047,3.3301237689997834,False
+g_1,39,Two zebras are standing together next to the fence,26.316781997680664,3.365193741999974,False
+g_1,40,A plate of fruit sitting next to another plate of food on a table,21.739009857177734,3.4169932539998626,False
+g_1,41,A man in shorts is taking a picture next to a red light,24.699663162231445,3.4027117959999487,False
+g_1,42,A young man and a small boy are talking about a piece of pizza,11.220237731933594,3.3998754610001924,False
+g_1,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",17.75019073486328,3.4398732739996376,False
+g_1,44,"Two youths wearing parka style coats, one eating and the other laughing",19.038837432861328,3.4697588859999087,False
+g_1,45,Some people are standing around in a room,20.789770126342773,3.4171990979998554,False
+g_1,46,A lady that is smoking something and has a large hat,22.601274490356445,3.438919063999947,False
+g_1,47,Bears lope over the ground in a dry landscape,29.1873836517334,3.3701671960002386,False
+g_1,48,A woman holding food up to her mouth,12.401275634765625,3.4211061820001305,False
+g_1,49,A man handing an elephant a stick in an enclosure at a zoo,22.165437698364258,3.3282420040000034,False
+g_1,50,Skateboarder holding the bottom of his board in the air,26.335927963256836,3.3663425909999205,False
+g_1,51,A big yellow school bus shown through the rear view of another school bus,24.848173141479492,3.297950095000033,False
+g_1,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",21.30122947692871,3.3591971390001163,False
+g_1,53,Giraffes in their wood and grass zoo enclosure,27.916967391967773,3.3037426709997817,False
+g_1,54,A snowboarder in a brown jacket is doing a trick,23.5195255279541,3.307952912000019,False
+g_1,55,A toilet and bathtub in a dark room with abnormal plumbing,22.43102264404297,3.3051204479997978,False
+g_1,56,An assortment of fruits and vegetable all set together,22.58133888244629,3.3129395750002004,False
+g_1,57,A class picture of the Goodmayes Boys' School in April of 1929,21.15365219116211,3.3925149560000136,False
+g_1,58,A simple room with minimal decor and furniture,18.995529174804688,3.346715055000004,False
+g_1,59,A number of horses standing near one another,21.364042282104492,3.3128888699998242,False
+g_1,60,Man throwing frisbee in a green park with trees,17.466064453125,3.335161805000098,False
+g_1,61,A man hitting a tennis ball with a tennis racquet,24.253494262695312,3.3351034050001545,False
+g_1,62,A girl with some food and drink at a table,21.318357467651367,3.3126408929997524,False
+g_1,63,A bunch of items that are on a counter,21.222877502441406,3.3262772730004144,False
+g_1,64,The opened laptop is sitting on the table along with other technological tools,23.945552825927734,3.364491369999996,False
+g_1,65,A comfortable hotel room featuring a big screen television,20.383285522460938,3.406191182999919,False
+g_1,66,A dog playing with something in the woods,22.166725158691406,3.334188515999813,False
+g_1,67,The person is sleeping on a park bench,23.29256248474121,3.3197526640001342,False
+g_1,68,Person on tennis court preparing to return a volley,27.491165161132812,3.3740682289999313,False
+g_1,69,A group of people pose for a picture at the table,18.99136734008789,3.387355757000023,False
+g_1,70,A flock of swans swims in a bay,24.210514068603516,3.3859555869998985,False
+g_1,71,A large cheese pizza being served to customers,20.100645065307617,3.414119780999954,False
+g_1,72,A woman swings her tennis racket while reaching upward,14.82575511932373,3.368546629999855,False
+g_1,73,A small bathroom with a closet off to the side,26.03241539001465,3.3960574309999174,False
+g_1,74,A tilted traffic pole on the island of the street with broken concrete,22.081356048583984,3.394061630000124,False
+g_1,75,A woman cooking on an old fashioned stove,22.887657165527344,3.352018415999737,False
+g_1,76,"A street filled with older cars, buses and motorcycles",25.90869903564453,3.5496081470000718,False
+g_1,77,A market display case filled with different colored vegetables,22.844039916992188,3.5581960209997305,False
+g_1,78,A picture of a little statue in some dirt,23.084331512451172,3.399396004999744,False
+g_1,79,A man in a racing bib in his skis and a beanie,21.436861038208008,3.3454000619999533,False
+g_1,80,A tall monitor is near a keyboard and a mouse,20.95121192932129,3.3549814819998574,False
+g_1,81,A man on his bike with his friend riding on the back,19.678939819335938,3.329799906000062,False
+g_1,82,Rider on a horse jumping over a fence,25.30021095275879,3.4070301619999555,False
+g_1,83,A vintage photo of some people sitting under an umbrella,30.424945831298828,3.384441844000321,False
+g_1,84,A very bright and shinny refurbished red truck,19.097196578979492,3.3102050400002554,False
+g_1,85,A bedroom with built in television and open fireplace,24.568357467651367,3.360722970000097,False
+g_1,86,A large bus on the side of a street,25.060800552368164,3.807336591999956,False
+g_1,87,Smoggy picture of many trains in a busy train station,21.27520751953125,3.745973760000197,False
+g_1,88,Surfers ride towering waves on the open ocean,22.646055221557617,3.373132494999936,False
+g_1,89,An apple tree is shown in the middle of an orchard,24.476757049560547,3.3124638009999217,False
+g_1,90,"A person holding a sandwich, about to eat it",21.690759658813477,3.4093018860003212,False
+g_1,91,Three giraffes walking on a gravel ground near a body of water,24.325170516967773,3.4021082089998345,False
+g_1,92,A pizza served on a white plate next to empty wine glass and beer,21.042247772216797,3.3372449290000077,False
+g_1,93,A black and white cat drinks water from a sink faucet,19.63270378112793,3.355556555000021,False
+g_1,94,A man standing next to a horse in the woods,26.154884338378906,3.310622383000009,False
+g_1,95,Two elephants are in the middle of a circus ring,22.669336318969727,3.3300593310000295,False
+g_1,96,A motorcycle parked next to a green tent in a field,24.527061462402344,3.3503012770001988,False
+g_1,97,A shirtless man walking a bike down a rural street,18.850889205932617,3.2713325639997493,True
+g_1,98,A young boy and an elderly man taking a pony out for a walk,24.331274032592773,3.320370093999827,False
+g_1,99,Man surfing a wave on a dull day,20.741249084472656,3.40752902200029,False
+g_3,0,A male tennis player in white shorts is playing tennis,29.639036178588867,5.239395029999741,False
+g_3,1,Some children are riding on a mini orange train,30.47381019592285,5.234024198000043,False
+g_3,2,A red double decker bus that is in the middle of the road,25.83165740966797,5.267102625000007,False
+g_3,3,Two airplanes flying in the sky above a black bridge,23.521066665649414,5.264619481999944,False
+g_3,4,A white bowl of green granny smith apples,21.853742599487305,5.2267130129998804,False
+g_3,5,A young man is body surfing and paddling in the water,24.36042022705078,5.318868544999987,False
+g_3,6,A person in skis flies in the air from doing a trick,28.442686080932617,5.302444037999976,False
+g_3,7,A crowd of people stand near a man behind a bar with wine bottles on it,23.127437591552734,5.251155820999884,False
+g_3,8,A man in a shirt and tie motioning with his hand,19.32040786743164,5.289449264999803,False
+g_3,9,A man surfing on a large wave in the ocean,25.39453887939453,5.259817939000186,False
+g_3,10,A group of people on the sidewalk watching two young children,23.248062133789062,5.284155284000008,False
+g_3,11,A large golden airplane is on the runway,25.529375076293945,5.278338643000097,False
+g_3,12,A baseball player holding a bat next to a base,22.471960067749023,5.284139050000249,False
+g_3,13,A women in costume who is talking on a cell phone,25.05911636352539,5.296068014999946,False
+g_3,14,A group of children sitting in the grass with two of them holding a Frisbee,26.31877899169922,5.21328901600009,False
+g_3,15,A small child stands in the rain with an umbrella,29.574935913085938,5.247185103999982,False
+g_3,16,An elephant is seen head on amongst other elephants,20.911245346069336,5.228783723000106,False
+g_3,17,A table topped with two wine glasses and a centerpiece,23.743114471435547,5.234647340000265,False
+g_3,18,Four sided clock up on a black post,24.795852661132812,5.242278159999842,False
+g_3,19,Two people are sitting on chairs talking on at a corner,24.102371215820312,5.261042846999771,False
+g_3,20,Two young girls petting goats in a pen,29.114896774291992,5.216462073999992,False
+g_3,21,A woman smiling as she walks toward bunches of bananas,31.306671142578125,5.28649570000016,False
+g_3,22,Many people in a room and using the laptops,20.499122619628906,5.219341088999954,False
+g_3,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",24.321317672729492,5.240651928000261,False
+g_3,24,A group of young males sitting around eating a meal,27.364051818847656,5.269555856999887,False
+g_3,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",25.2283878326416,5.244660480000221,False
+g_3,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,29.083389282226562,5.251747381999849,False
+g_3,27,A stop sign behind a green chain link fence,34.264503479003906,5.2177311770001324,False
+g_3,28,A woman sitting at a table topped with pizza,28.395689010620117,5.275379901999713,False
+g_3,29,A telephone has it receiver replaced with a banana,18.35244369506836,5.323343807000128,False
+g_3,30,A table with two laptops and chairs,25.405609130859375,5.225431539000056,False
+g_3,31,A person is standing in some water is flying a kite,27.65132713317871,5.230261681000229,False
+g_3,32,A room full of colorful furniture and a tv,25.214599609375,5.291423398000006,False
+g_3,33,A long bridge with cars has a train going underneath,18.871990203857422,5.223526713999945,False
+g_3,34,Close up of sandwich cut with knife and plate,21.836162567138672,5.207892496000113,False
+g_3,35,City buses on a city street in the dawn hours,28.536653518676758,5.277148475000104,False
+g_3,36,An image of a stop sign and yield sign,24.361265182495117,5.22787039800005,False
+g_3,37,A cat and a computer mouse on the ground,27.017414093017578,5.212181108000095,False
+g_3,38,A woman exercising a brown horse in a riding ring,25.6877384185791,5.283095619000051,False
+g_3,39,Two zebras are standing together next to the fence,28.589221954345703,5.246181985000021,False
+g_3,40,A plate of fruit sitting next to another plate of food on a table,22.886934280395508,5.220673247999912,False
+g_3,41,A man in shorts is taking a picture next to a red light,27.979206085205078,5.241712142999859,False
+g_3,42,A young man and a small boy are talking about a piece of pizza,25.335744857788086,5.25608559300008,False
+g_3,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",21.23427963256836,5.262285109999993,False
+g_3,44,"Two youths wearing parka style coats, one eating and the other laughing",25.392982482910156,5.2597423680003885,False
+g_3,45,Some people are standing around in a room,21.650718688964844,5.2298966130001645,False
+g_3,46,A lady that is smoking something and has a large hat,24.5092830657959,5.323772846999873,False
+g_3,47,Bears lope over the ground in a dry landscape,27.901268005371094,5.214590617999875,False
+g_3,48,A woman holding food up to her mouth,24.14017105102539,5.249438805999944,False
+g_3,49,A man handing an elephant a stick in an enclosure at a zoo,23.813692092895508,5.218841101999715,False
+g_3,50,Skateboarder holding the bottom of his board in the air,25.552839279174805,5.265386329000194,False
+g_3,51,A big yellow school bus shown through the rear view of another school bus,28.141937255859375,5.216477115000089,False
+g_3,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",23.151599884033203,5.233492021000075,False
+g_3,53,Giraffes in their wood and grass zoo enclosure,27.950281143188477,5.2073347690002265,False
+g_3,54,A snowboarder in a brown jacket is doing a trick,24.090919494628906,5.240831330000219,False
+g_3,55,A toilet and bathtub in a dark room with abnormal plumbing,25.678529739379883,5.279111280000052,False
+g_3,56,An assortment of fruits and vegetable all set together,24.28107452392578,5.20499825700017,False
+g_3,57,A class picture of the Goodmayes Boys' School in April of 1929,30.91482162475586,5.29600808899977,False
+g_3,58,A simple room with minimal decor and furniture,24.653148651123047,5.247780496999894,False
+g_3,59,A number of horses standing near one another,27.335918426513672,5.212200118000055,False
+g_3,60,Man throwing frisbee in a green park with trees,24.96392059326172,5.244259475000035,False
+g_3,61,A man hitting a tennis ball with a tennis racquet,24.370603561401367,5.213256357999853,False
+g_3,62,A girl with some food and drink at a table,21.74608612060547,5.218556972999977,False
+g_3,63,A bunch of items that are on a counter,25.353748321533203,5.266901993999909,False
+g_3,64,The opened laptop is sitting on the table along with other technological tools,24.036495208740234,5.251230440999734,False
+g_3,65,A comfortable hotel room featuring a big screen television,23.480226516723633,5.265399979999984,False
+g_3,66,A dog playing with something in the woods,24.536209106445312,5.197125632999814,False
+g_3,67,The person is sleeping on a park bench,23.371673583984375,5.1941603549998945,False
+g_3,68,Person on tennis court preparing to return a volley,27.36249542236328,5.271124063000116,False
+g_3,69,A group of people pose for a picture at the table,24.024005889892578,5.238897593999809,False
+g_3,70,A flock of swans swims in a bay,24.95407485961914,5.262390848999985,False
+g_3,71,A large cheese pizza being served to customers,30.38105010986328,5.268862645999889,False
+g_3,72,A woman swings her tennis racket while reaching upward,26.97256851196289,5.194141822999882,False
+g_3,73,A small bathroom with a closet off to the side,27.029117584228516,5.226097641999786,False
+g_3,74,A tilted traffic pole on the island of the street with broken concrete,26.947059631347656,5.2394896679998055,False
+g_3,75,A woman cooking on an old fashioned stove,23.962800979614258,5.23289015499995,False
+g_3,76,"A street filled with older cars, buses and motorcycles",27.26366424560547,5.2345133670000905,False
+g_3,77,A market display case filled with different colored vegetables,25.290664672851562,5.296935937999933,False
+g_3,78,A picture of a little statue in some dirt,30.789161682128906,5.2266418170002,False
+g_3,79,A man in a racing bib in his skis and a beanie,20.78346824645996,5.276002455999787,False
+g_3,80,A tall monitor is near a keyboard and a mouse,20.120779037475586,5.2712592590000895,False
+g_3,81,A man on his bike with his friend riding on the back,22.95646858215332,5.217073260000234,False
+g_3,82,Rider on a horse jumping over a fence,24.305570602416992,5.273803459000192,False
+g_3,83,A vintage photo of some people sitting under an umbrella,29.58141326904297,5.272518218000187,False
+g_3,84,A very bright and shinny refurbished red truck,26.67343521118164,5.218701300999783,False
+g_3,85,A bedroom with built in television and open fireplace,23.594812393188477,5.2843962350002585,False
+g_3,86,A large bus on the side of a street,24.27973747253418,5.241757627999959,False
+g_3,87,Smoggy picture of many trains in a busy train station,22.059492111206055,5.2038737050002055,False
+g_3,88,Surfers ride towering waves on the open ocean,22.483848571777344,5.307537363999927,False
+g_3,89,An apple tree is shown in the middle of an orchard,28.54408073425293,5.209790323000107,False
+g_3,90,"A person holding a sandwich, about to eat it",24.909990310668945,5.289129128999775,False
+g_3,91,Three giraffes walking on a gravel ground near a body of water,29.198955535888672,5.226294436999979,False
+g_3,92,A pizza served on a white plate next to empty wine glass and beer,26.280420303344727,5.23168899600023,False
+g_3,93,A black and white cat drinks water from a sink faucet,29.549419403076172,5.300052059999871,False
+g_3,94,A man standing next to a horse in the woods,30.762840270996094,5.214314349000233,False
+g_3,95,Two elephants are in the middle of a circus ring,23.96399688720703,5.217619274999834,False
+g_3,96,A motorcycle parked next to a green tent in a field,29.526784896850586,5.2546445520001726,False
+g_3,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.156150552000327,True
+g_3,98,A young boy and an elderly man taking a pony out for a walk,26.985403060913086,5.222829441000158,False
+g_3,99,Man surfing a wave on a dull day,25.131866455078125,5.294797852000102,False
+g_5,0,A male tennis player in white shorts is playing tennis,26.376819610595703,5.2560183810001035,False
+g_5,1,Some children are riding on a mini orange train,22.01514434814453,5.233725385000071,False
+g_5,2,A red double decker bus that is in the middle of the road,25.506328582763672,5.248239848000139,False
+g_5,3,Two airplanes flying in the sky above a black bridge,26.2451114654541,5.239566667999952,False
+g_5,4,A white bowl of green granny smith apples,22.775033950805664,5.252342642000258,False
+g_5,5,A young man is body surfing and paddling in the water,25.563690185546875,5.2604737799997565,False
+g_5,6,A person in skis flies in the air from doing a trick,25.904529571533203,5.248982938000154,False
+g_5,7,A crowd of people stand near a man behind a bar with wine bottles on it,25.554752349853516,5.276507976000175,False
+g_5,8,A man in a shirt and tie motioning with his hand,17.06479263305664,5.307936062999943,False
+g_5,9,A man surfing on a large wave in the ocean,22.580095291137695,5.267142958000022,False
+g_5,10,A group of people on the sidewalk watching two young children,23.593265533447266,5.280735669000023,False
+g_5,11,A large golden airplane is on the runway,28.167612075805664,5.28562356700013,False
+g_5,12,A baseball player holding a bat next to a base,18.293296813964844,5.276935670000057,False
+g_5,13,A women in costume who is talking on a cell phone,18.308717727661133,5.319868475000021,False
+g_5,14,A group of children sitting in the grass with two of them holding a Frisbee,30.017005920410156,5.232388109000112,False
+g_5,15,A small child stands in the rain with an umbrella,28.800630569458008,5.308057285999894,False
+g_5,16,An elephant is seen head on amongst other elephants,24.290245056152344,5.2241275189999214,False
+g_5,17,A table topped with two wine glasses and a centerpiece,25.378141403198242,5.261783054999796,False
+g_5,18,Four sided clock up on a black post,26.239004135131836,5.269197320999865,False
+g_5,19,Two people are sitting on chairs talking on at a corner,23.29850196838379,5.290255215999878,False
+g_5,20,Two young girls petting goats in a pen,31.57561492919922,5.22921659199983,False
+g_5,21,A woman smiling as she walks toward bunches of bananas,32.06227493286133,5.287139293999644,False
+g_5,22,Many people in a room and using the laptops,24.26544761657715,5.262985073999971,False
+g_5,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",23.8670654296875,5.234568460999981,False
+g_5,24,A group of young males sitting around eating a meal,27.19590950012207,5.2692526600003475,False
+g_5,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",27.39223289489746,5.260129475999747,False
+g_5,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,30.8250732421875,5.247307548000208,False
+g_5,27,A stop sign behind a green chain link fence,27.380224227905273,5.1862996849999945,False
+g_5,28,A woman sitting at a table topped with pizza,27.09737205505371,5.274318717999904,False
+g_5,29,A telephone has it receiver replaced with a banana,18.16330909729004,5.290452479000123,False
+g_5,30,A table with two laptops and chairs,29.684293746948242,5.248372626000219,False
+g_5,31,A person is standing in some water is flying a kite,26.451154708862305,5.239039102999868,False
+g_5,32,A room full of colorful furniture and a tv,26.585668563842773,5.318513129000166,False
+g_5,33,A long bridge with cars has a train going underneath,18.29918670654297,5.240173084000162,False
+g_5,34,Close up of sandwich cut with knife and plate,21.47775650024414,5.231995068999822,False
+g_5,35,City buses on a city street in the dawn hours,26.660308837890625,5.296264063999843,False
+g_5,36,An image of a stop sign and yield sign,22.72242546081543,5.256604338000216,False
+g_5,37,A cat and a computer mouse on the ground,23.57889175415039,5.222609923999698,False
+g_5,38,A woman exercising a brown horse in a riding ring,22.676433563232422,5.291181332000178,False
+g_5,39,Two zebras are standing together next to the fence,31.56113624572754,5.250573515999804,False
+g_5,40,A plate of fruit sitting next to another plate of food on a table,21.170381546020508,5.2617143570000735,False
+g_5,41,A man in shorts is taking a picture next to a red light,28.425125122070312,5.256294401000105,False
+g_5,42,A young man and a small boy are talking about a piece of pizza,27.891210556030273,5.259679920000053,False
+g_5,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",22.910322189331055,5.294421013999909,False
+g_5,44,"Two youths wearing parka style coats, one eating and the other laughing",31.62322998046875,5.280656465999982,False
+g_5,45,Some people are standing around in a room,22.040328979492188,5.234905516999788,False
+g_5,46,A lady that is smoking something and has a large hat,25.61177635192871,5.371238188000007,False
+g_5,47,Bears lope over the ground in a dry landscape,30.047761917114258,5.2254672640001445,False
+g_5,48,A woman holding food up to her mouth,25.747390747070312,5.282424224999886,False
+g_5,49,A man handing an elephant a stick in an enclosure at a zoo,26.8247127532959,5.240250564999769,False
+g_5,50,Skateboarder holding the bottom of his board in the air,26.23058319091797,5.269069436999871,False
+g_5,51,A big yellow school bus shown through the rear view of another school bus,30.594545364379883,5.212849930000175,False
+g_5,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",25.862306594848633,5.318853028999911,False
+g_5,53,Giraffes in their wood and grass zoo enclosure,28.0904598236084,5.202275304000068,False
+g_5,54,A snowboarder in a brown jacket is doing a trick,24.787870407104492,5.247267663000002,False
+g_5,55,A toilet and bathtub in a dark room with abnormal plumbing,23.412803649902344,5.287496638999983,False
+g_5,56,An assortment of fruits and vegetable all set together,24.029857635498047,5.220969344999958,False
+g_5,57,A class picture of the Goodmayes Boys' School in April of 1929,29.284286499023438,5.2447840100003305,False
+g_5,58,A simple room with minimal decor and furniture,23.922897338867188,5.251055191999967,False
+g_5,59,A number of horses standing near one another,26.897361755371094,5.222131623000223,False
+g_5,60,Man throwing frisbee in a green park with trees,27.87859344482422,5.244382882000082,False
+g_5,61,A man hitting a tennis ball with a tennis racquet,24.233610153198242,5.213007916999686,False
+g_5,62,A girl with some food and drink at a table,23.18657112121582,5.2369758300001195,False
+g_5,63,A bunch of items that are on a counter,24.630483627319336,5.288130820999868,False
+g_5,64,The opened laptop is sitting on the table along with other technological tools,23.96883773803711,5.26556605199994,False
+g_5,65,A comfortable hotel room featuring a big screen television,26.91381072998047,5.228518492000148,False
+g_5,66,A dog playing with something in the woods,27.0059814453125,5.211656423000022,False
+g_5,67,The person is sleeping on a park bench,22.45778465270996,5.190634763000162,False
+g_5,68,Person on tennis court preparing to return a volley,26.643795013427734,5.2399189200000365,False
+g_5,69,A group of people pose for a picture at the table,24.347694396972656,5.245808760999807,False
+g_5,70,A flock of swans swims in a bay,25.601642608642578,5.257470740999906,False
+g_5,71,A large cheese pizza being served to customers,27.828662872314453,5.294573394000054,False
+g_5,72,A woman swings her tennis racket while reaching upward,24.47699546813965,5.226070764000269,False
+g_5,73,A small bathroom with a closet off to the side,25.038591384887695,5.255047912000009,False
+g_5,74,A tilted traffic pole on the island of the street with broken concrete,29.360807418823242,5.2741657709998435,False
+g_5,75,A woman cooking on an old fashioned stove,24.460412979125977,5.25247917500019,False
+g_5,76,"A street filled with older cars, buses and motorcycles",25.49477195739746,5.211825437000243,False
+g_5,77,A market display case filled with different colored vegetables,22.84208106994629,5.2812805319999825,False
+g_5,78,A picture of a little statue in some dirt,29.771392822265625,5.218344967999656,False
+g_5,79,A man in a racing bib in his skis and a beanie,26.912128448486328,5.2059212190001745,False
+g_5,80,A tall monitor is near a keyboard and a mouse,20.710344314575195,5.255764420000105,False
+g_5,81,A man on his bike with his friend riding on the back,23.869823455810547,5.233560041999681,False
+g_5,82,Rider on a horse jumping over a fence,25.783180236816406,5.309680463999939,False
+g_5,83,A vintage photo of some people sitting under an umbrella,28.875579833984375,5.265579234000143,False
+g_5,84,A very bright and shinny refurbished red truck,26.78562355041504,5.238388964000023,False
+g_5,85,A bedroom with built in television and open fireplace,23.8758602142334,5.343482974999915,False
+g_5,86,A large bus on the side of a street,23.574920654296875,5.254291542999908,False
+g_5,87,Smoggy picture of many trains in a busy train station,20.985048294067383,5.215649301000212,False
+g_5,88,Surfers ride towering waves on the open ocean,21.876964569091797,5.3245995370002674,False
+g_5,89,An apple tree is shown in the middle of an orchard,29.186376571655273,5.205971038999905,False
+g_5,90,"A person holding a sandwich, about to eat it",23.685606002807617,5.2687528550000025,False
+g_5,91,Three giraffes walking on a gravel ground near a body of water,30.420108795166016,5.269161328000337,False
+g_5,92,A pizza served on a white plate next to empty wine glass and beer,29.204505920410156,5.238799652000125,False
+g_5,93,A black and white cat drinks water from a sink faucet,29.527997970581055,5.3430894009998156,False
+g_5,94,A man standing next to a horse in the woods,28.247133255004883,5.202469543999996,False
+g_5,95,Two elephants are in the middle of a circus ring,26.155590057373047,5.206999685000028,False
+g_5,96,A motorcycle parked next to a green tent in a field,33.179561614990234,5.258547503000045,False
+g_5,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.142545837000398,True
+g_5,98,A young boy and an elderly man taking a pony out for a walk,28.336929321289062,5.229458143000102,False
+g_5,99,Man surfing a wave on a dull day,25.674057006835938,5.297759054999915,False
+g_7.5,0,A male tennis player in white shorts is playing tennis,26.03384017944336,5.272490212999855,False
+g_7.5,1,Some children are riding on a mini orange train,32.034873962402344,5.237904943000103,False
+g_7.5,2,A red double decker bus that is in the middle of the road,23.864803314208984,5.291495879000195,False
+g_7.5,3,Two airplanes flying in the sky above a black bridge,28.65700340270996,5.229406877000201,False
+g_7.5,4,A white bowl of green granny smith apples,23.20010757446289,5.233929899000032,False
+g_7.5,5,A young man is body surfing and paddling in the water,24.977367401123047,5.258792260000064,False
+g_7.5,6,A person in skis flies in the air from doing a trick,26.139698028564453,5.25699587400004,False
+g_7.5,7,A crowd of people stand near a man behind a bar with wine bottles on it,25.85793685913086,5.268327755999962,False
+g_7.5,8,A man in a shirt and tie motioning with his hand,20.520877838134766,5.265898454999842,False
+g_7.5,9,A man surfing on a large wave in the ocean,24.534461975097656,5.262131819999922,False
+g_7.5,10,A group of people on the sidewalk watching two young children,25.82006072998047,5.273238849000336,False
+g_7.5,11,A large golden airplane is on the runway,24.34745216369629,5.256830686000285,False
+g_7.5,12,A baseball player holding a bat next to a base,19.766666412353516,5.257762888999878,False
+g_7.5,13,A women in costume who is talking on a cell phone,25.63525390625,5.315028772000005,False
+g_7.5,14,A group of children sitting in the grass with two of them holding a Frisbee,29.194456100463867,5.209093413000119,False
+g_7.5,15,A small child stands in the rain with an umbrella,28.51021957397461,5.244979372999751,False
+g_7.5,16,An elephant is seen head on amongst other elephants,22.613080978393555,5.261523038999712,False
+g_7.5,17,A table topped with two wine glasses and a centerpiece,23.915203094482422,5.268004861999998,False
+g_7.5,18,Four sided clock up on a black post,26.367887496948242,5.243923175999953,False
+g_7.5,19,Two people are sitting on chairs talking on at a corner,21.823318481445312,5.261267659000168,False
+g_7.5,20,Two young girls petting goats in a pen,27.576622009277344,5.194982765000077,False
+g_7.5,21,A woman smiling as she walks toward bunches of bananas,31.44129180908203,5.28120597599991,False
+g_7.5,22,Many people in a room and using the laptops,24.075279235839844,5.264035937999779,False
+g_7.5,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",24.730886459350586,5.241399029000149,False
+g_7.5,24,A group of young males sitting around eating a meal,27.97068977355957,5.280266726000264,False
+g_7.5,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",26.52522087097168,5.261570471000141,False
+g_7.5,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,27.668893814086914,5.262483428999985,False
+g_7.5,27,A stop sign behind a green chain link fence,24.685733795166016,5.218555534000188,False
+g_7.5,28,A woman sitting at a table topped with pizza,27.550884246826172,5.269712277000053,False
+g_7.5,29,A telephone has it receiver replaced with a banana,22.67061424255371,5.250387840000258,False
+g_7.5,30,A table with two laptops and chairs,30.020830154418945,5.224118577000354,False
+g_7.5,31,A person is standing in some water is flying a kite,28.167030334472656,5.222527561000334,False
+g_7.5,32,A room full of colorful furniture and a tv,26.1849308013916,5.2840066990002015,False
+g_7.5,33,A long bridge with cars has a train going underneath,19.17306900024414,5.221008231000269,False
+g_7.5,34,Close up of sandwich cut with knife and plate,24.90523338317871,5.219955309999932,False
+g_7.5,35,City buses on a city street in the dawn hours,26.659503936767578,5.24977271600028,False
+g_7.5,36,An image of a stop sign and yield sign,22.201555252075195,5.222268690999954,False
+g_7.5,37,A cat and a computer mouse on the ground,21.778213500976562,5.21452925299991,False
+g_7.5,38,A woman exercising a brown horse in a riding ring,24.075504302978516,5.265130448000036,False
+g_7.5,39,Two zebras are standing together next to the fence,31.7291202545166,5.247721515999729,False
+g_7.5,40,A plate of fruit sitting next to another plate of food on a table,22.006792068481445,5.211799070999859,False
+g_7.5,41,A man in shorts is taking a picture next to a red light,28.744956970214844,5.291603681000197,False
+g_7.5,42,A young man and a small boy are talking about a piece of pizza,27.81291389465332,5.233623922999868,False
+g_7.5,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",22.729570388793945,5.248382698000114,False
+g_7.5,44,"Two youths wearing parka style coats, one eating and the other laughing",30.567089080810547,5.260636149999755,False
+g_7.5,45,Some people are standing around in a room,25.352811813354492,5.204260413000156,False
+g_7.5,46,A lady that is smoking something and has a large hat,25.999059677124023,5.319608845000403,False
+g_7.5,47,Bears lope over the ground in a dry landscape,30.775922775268555,5.194211527999869,False
+g_7.5,48,A woman holding food up to her mouth,22.938879013061523,5.260364793999997,False
+g_7.5,49,A man handing an elephant a stick in an enclosure at a zoo,27.516698837280273,5.250106737999886,False
+g_7.5,50,Skateboarder holding the bottom of his board in the air,25.956430435180664,5.259781694000139,False
+g_7.5,51,A big yellow school bus shown through the rear view of another school bus,30.5564022064209,5.216964924999957,False
+g_7.5,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",30.305177688598633,5.309967101999973,False
+g_7.5,53,Giraffes in their wood and grass zoo enclosure,27.975955963134766,5.204353858000104,False
+g_7.5,54,A snowboarder in a brown jacket is doing a trick,26.780420303344727,5.194629096000426,False
+g_7.5,55,A toilet and bathtub in a dark room with abnormal plumbing,23.66719627380371,5.258468170000015,False
+g_7.5,56,An assortment of fruits and vegetable all set together,24.480802536010742,5.226491314000214,False
+g_7.5,57,A class picture of the Goodmayes Boys' School in April of 1929,30.685928344726562,5.28571723999994,False
+g_7.5,58,A simple room with minimal decor and furniture,26.248329162597656,5.246817226000076,False
+g_7.5,59,A number of horses standing near one another,27.504878997802734,5.227008344999831,False
+g_7.5,60,Man throwing frisbee in a green park with trees,31.563817977905273,5.246370200000001,False
+g_7.5,61,A man hitting a tennis ball with a tennis racquet,25.340932846069336,5.256495121999706,False
+g_7.5,62,A girl with some food and drink at a table,25.593358993530273,5.2605101960002685,False
+g_7.5,63,A bunch of items that are on a counter,18.072538375854492,5.28627926199988,False
+g_7.5,64,The opened laptop is sitting on the table along with other technological tools,23.561494827270508,5.254999816999771,False
+g_7.5,65,A comfortable hotel room featuring a big screen television,24.732301712036133,5.262278052000056,False
+g_7.5,66,A dog playing with something in the woods,22.42699432373047,5.276007421000031,False
+g_7.5,67,The person is sleeping on a park bench,21.175233840942383,5.207660660000329,False
+g_7.5,68,Person on tennis court preparing to return a volley,25.869813919067383,5.290319439000086,False
+g_7.5,69,A group of people pose for a picture at the table,22.465288162231445,5.250645086000077,False
+g_7.5,70,A flock of swans swims in a bay,25.379013061523438,5.238476253000044,False
+g_7.5,71,A large cheese pizza being served to customers,28.670618057250977,5.260333686000195,False
+g_7.5,72,A woman swings her tennis racket while reaching upward,23.05815887451172,5.222445404000155,False
+g_7.5,73,A small bathroom with a closet off to the side,26.589176177978516,5.247181831000034,False
+g_7.5,74,A tilted traffic pole on the island of the street with broken concrete,28.026729583740234,5.290121661000285,False
+g_7.5,75,A woman cooking on an old fashioned stove,24.347806930541992,5.251379676999932,False
+g_7.5,76,"A street filled with older cars, buses and motorcycles",25.302108764648438,5.230822700999852,False
+g_7.5,77,A market display case filled with different colored vegetables,27.541929244995117,5.264824428999873,False
+g_7.5,78,A picture of a little statue in some dirt,31.23826026916504,5.235537764000128,False
+g_7.5,79,A man in a racing bib in his skis and a beanie,27.87473487854004,5.226153294999676,False
+g_7.5,80,A tall monitor is near a keyboard and a mouse,22.32872772216797,5.246310305999941,False
+g_7.5,81,A man on his bike with his friend riding on the back,23.734331130981445,5.22295429199994,False
+g_7.5,82,Rider on a horse jumping over a fence,24.975276947021484,5.248035290000189,False
+g_7.5,83,A vintage photo of some people sitting under an umbrella,29.292911529541016,5.269671720000133,False
+g_7.5,84,A very bright and shinny refurbished red truck,26.07561683654785,5.224404264999976,False
+g_7.5,85,A bedroom with built in television and open fireplace,23.04363250732422,5.298066245999507,False
+g_7.5,86,A large bus on the side of a street,22.713565826416016,5.222894969999288,False
+g_7.5,87,Smoggy picture of many trains in a busy train station,21.597007751464844,5.217795319999823,False
+g_7.5,88,Surfers ride towering waves on the open ocean,23.2075252532959,5.300679772999501,False
+g_7.5,89,An apple tree is shown in the middle of an orchard,30.100833892822266,5.1980986309999935,False
+g_7.5,90,"A person holding a sandwich, about to eat it",23.389869689941406,5.2377235109997855,False
+g_7.5,91,Three giraffes walking on a gravel ground near a body of water,28.843313217163086,5.225280171000122,False
+g_7.5,92,A pizza served on a white plate next to empty wine glass and beer,29.351577758789062,5.226651185999799,False
+g_7.5,93,A black and white cat drinks water from a sink faucet,31.105735778808594,5.314024922000499,False
+g_7.5,94,A man standing next to a horse in the woods,30.27513313293457,5.188433192999582,False
+g_7.5,95,Two elephants are in the middle of a circus ring,26.993501663208008,5.207672241000182,False
+g_7.5,96,A motorcycle parked next to a green tent in a field,33.76652145385742,5.246666236000237,False
+g_7.5,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.155447424000158,True
+g_7.5,98,A young boy and an elderly man taking a pony out for a walk,27.974519729614258,5.252189015000113,False
+g_7.5,99,Man surfing a wave on a dull day,25.528139114379883,5.301900948999901,False
+g_10,0,A male tennis player in white shorts is playing tennis,25.76669692993164,5.254282220999812,False
+g_10,1,Some children are riding on a mini orange train,27.423095703125,5.231352781999703,False
+g_10,2,A red double decker bus that is in the middle of the road,24.260272979736328,5.365182184999867,False
+g_10,3,Two airplanes flying in the sky above a black bridge,31.28976821899414,5.25263857400023,False
+g_10,4,A white bowl of green granny smith apples,23.26711082458496,5.2600959889996375,False
+g_10,5,A young man is body surfing and paddling in the water,23.851308822631836,5.276690775999668,False
+g_10,6,A person in skis flies in the air from doing a trick,27.815427780151367,5.2632563229999505,False
+g_10,7,A crowd of people stand near a man behind a bar with wine bottles on it,24.09564781188965,5.303405931999805,False
+g_10,8,A man in a shirt and tie motioning with his hand,21.176925659179688,5.253530348999448,False
+g_10,9,A man surfing on a large wave in the ocean,24.527015686035156,5.255055515000095,False
+g_10,10,A group of people on the sidewalk watching two young children,27.42156982421875,5.26939061199937,False
+g_10,11,A large golden airplane is on the runway,25.516712188720703,5.258843233000334,False
+g_10,12,A baseball player holding a bat next to a base,22.347850799560547,5.263523442000405,False
+g_10,13,A women in costume who is talking on a cell phone,26.172374725341797,5.289287730000069,False
+g_10,14,A group of children sitting in the grass with two of them holding a Frisbee,27.499385833740234,5.209576492999986,False
+g_10,15,A small child stands in the rain with an umbrella,28.791040420532227,5.233242622999569,False
+g_10,16,An elephant is seen head on amongst other elephants,22.974956512451172,5.210508742999991,False
+g_10,17,A table topped with two wine glasses and a centerpiece,24.571632385253906,5.250477915999909,False
+g_10,18,Four sided clock up on a black post,28.617494583129883,5.256328216999464,False
+g_10,19,Two people are sitting on chairs talking on at a corner,22.09777069091797,5.27262357499967,False
+g_10,20,Two young girls petting goats in a pen,27.55033302307129,5.2055010819995005,False
+g_10,21,A woman smiling as she walks toward bunches of bananas,31.00835418701172,5.284206768999866,False
+g_10,22,Many people in a room and using the laptops,25.042343139648438,5.25352526000006,False
+g_10,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",26.482898712158203,5.236582262999946,False
+g_10,24,A group of young males sitting around eating a meal,29.335285186767578,5.270326111000031,False
+g_10,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",28.036550521850586,5.263749361000009,False
+g_10,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,27.708757400512695,5.2608796450003865,False
+g_10,27,A stop sign behind a green chain link fence,26.700008392333984,5.233352489000026,False
+g_10,28,A woman sitting at a table topped with pizza,25.796058654785156,5.246057932999975,False
+g_10,29,A telephone has it receiver replaced with a banana,22.695926666259766,5.300365896000585,False
+g_10,30,A table with two laptops and chairs,28.447856903076172,5.240860972999144,False
+g_10,31,A person is standing in some water is flying a kite,27.21630859375,5.238481958999728,False
+g_10,32,A room full of colorful furniture and a tv,28.054222106933594,5.271255728999677,False
+g_10,33,A long bridge with cars has a train going underneath,19.590818405151367,5.23127449399999,False
+g_10,34,Close up of sandwich cut with knife and plate,23.489818572998047,5.226759817999664,False
+g_10,35,City buses on a city street in the dawn hours,26.320934295654297,5.266138311000759,False
+g_10,36,An image of a stop sign and yield sign,22.339725494384766,5.2443773220002186,False
+g_10,37,A cat and a computer mouse on the ground,23.80890464782715,5.226596762000554,False
+g_10,38,A woman exercising a brown horse in a riding ring,23.373395919799805,5.2883621470000435,False
+g_10,39,Two zebras are standing together next to the fence,29.791217803955078,5.254342264000115,False
+g_10,40,A plate of fruit sitting next to another plate of food on a table,23.74397087097168,5.211682924999877,False
+g_10,41,A man in shorts is taking a picture next to a red light,28.807676315307617,5.260534930000176,False
+g_10,42,A young man and a small boy are talking about a piece of pizza,28.526405334472656,5.2360686570000325,False
+g_10,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",23.31353759765625,5.24483292900004,False
+g_10,44,"Two youths wearing parka style coats, one eating and the other laughing",33.01326370239258,5.247610287000498,False
+g_10,45,Some people are standing around in a room,24.90384292602539,5.2003475089995845,False
+g_10,46,A lady that is smoking something and has a large hat,22.954221725463867,5.299853992999488,False
+g_10,47,Bears lope over the ground in a dry landscape,29.098787307739258,5.171090701999674,False
+g_10,48,A woman holding food up to her mouth,23.94920539855957,5.219329188000302,False
+g_10,49,A man handing an elephant a stick in an enclosure at a zoo,24.582088470458984,5.255857324000317,False
+g_10,50,Skateboarder holding the bottom of his board in the air,27.20409393310547,5.253256099999817,False
+g_10,51,A big yellow school bus shown through the rear view of another school bus,30.36892318725586,5.223411214000407,False
+g_10,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",30.166276931762695,5.3011767719999625,False
+g_10,53,Giraffes in their wood and grass zoo enclosure,28.146076202392578,5.197554133000267,False
+g_10,54,A snowboarder in a brown jacket is doing a trick,25.410879135131836,5.2312386949997745,False
+g_10,55,A toilet and bathtub in a dark room with abnormal plumbing,24.433835983276367,5.254747723000037,False
+g_10,56,An assortment of fruits and vegetable all set together,25.152359008789062,5.217828277000081,False
+g_10,57,A class picture of the Goodmayes Boys' School in April of 1929,28.490713119506836,5.279652770999746,False
+g_10,58,A simple room with minimal decor and furniture,26.398696899414062,5.22930816600001,False
+g_10,59,A number of horses standing near one another,27.421775817871094,5.205894565999188,False
+g_10,60,Man throwing frisbee in a green park with trees,30.63960075378418,5.239274902999568,False
+g_10,61,A man hitting a tennis ball with a tennis racquet,25.634401321411133,5.25192565099951,False
+g_10,62,A girl with some food and drink at a table,25.47092056274414,5.249524976999965,False
+g_10,63,A bunch of items that are on a counter,19.044933319091797,5.317439453999214,False
+g_10,64,The opened laptop is sitting on the table along with other technological tools,23.216197967529297,5.2655997530000604,False
+g_10,65,A comfortable hotel room featuring a big screen television,24.494483947753906,5.267898692999552,False
+g_10,66,A dog playing with something in the woods,25.33133316040039,5.238153659000091,False
+g_10,67,The person is sleeping on a park bench,20.904197692871094,5.2044057089997295,False
+g_10,68,Person on tennis court preparing to return a volley,25.71953773498535,5.2660868399998435,False
+g_10,69,A group of people pose for a picture at the table,22.639190673828125,5.240018346999932,False
+g_10,70,A flock of swans swims in a bay,24.960670471191406,5.219758262000141,False
+g_10,71,A large cheese pizza being served to customers,27.995941162109375,5.278924657999596,False
+g_10,72,A woman swings her tennis racket while reaching upward,23.175588607788086,5.208764199000143,False
+g_10,73,A small bathroom with a closet off to the side,26.419889450073242,5.238570575000267,False
+g_10,74,A tilted traffic pole on the island of the street with broken concrete,28.153709411621094,5.274867664999874,False
+g_10,75,A woman cooking on an old fashioned stove,24.481115341186523,5.239500143999976,False
+g_10,76,"A street filled with older cars, buses and motorcycles",25.344982147216797,5.268305276000319,False
+g_10,77,A market display case filled with different colored vegetables,29.20169448852539,5.236637592000079,False
+g_10,78,A picture of a little statue in some dirt,30.348539352416992,5.223546774999704,False
+g_10,79,A man in a racing bib in his skis and a beanie,27.777015686035156,5.2756426280002415,False
+g_10,80,A tall monitor is near a keyboard and a mouse,22.555973052978516,5.240876949999802,False
+g_10,81,A man on his bike with his friend riding on the back,22.949787139892578,5.222806443999616,False
+g_10,82,Rider on a horse jumping over a fence,26.529525756835938,5.243740273000185,False
+g_10,83,A vintage photo of some people sitting under an umbrella,29.943470001220703,5.237246407000384,False
+g_10,84,A very bright and shinny refurbished red truck,27.40505027770996,5.207536900999912,False
+g_10,85,A bedroom with built in television and open fireplace,22.116106033325195,5.342893361999813,False
+g_10,86,A large bus on the side of a street,23.856130599975586,5.2182090910000625,False
+g_10,87,Smoggy picture of many trains in a busy train station,24.955854415893555,5.263288432000081,False
+g_10,88,Surfers ride towering waves on the open ocean,23.318025588989258,5.246329100999901,False
+g_10,89,An apple tree is shown in the middle of an orchard,29.989501953125,5.175393115000588,False
+g_10,90,"A person holding a sandwich, about to eat it",23.201236724853516,5.283966484999837,False
+g_10,91,Three giraffes walking on a gravel ground near a body of water,27.065250396728516,5.210111982999479,False
+g_10,92,A pizza served on a white plate next to empty wine glass and beer,29.57984161376953,5.218439532999582,False
+g_10,93,A black and white cat drinks water from a sink faucet,32.06752395629883,5.306807564999872,False
+g_10,94,A man standing next to a horse in the woods,29.246231079101562,5.20156527600011,False
+g_10,95,Two elephants are in the middle of a circus ring,27.53834342956543,5.188527483999678,False
+g_10,96,A motorcycle parked next to a green tent in a field,33.65550231933594,5.244469532000039,False
+g_10,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.1460686800000985,True
+g_10,98,A young boy and an elderly man taking a pony out for a walk,28.98360252380371,5.2724901629999295,False
+g_10,99,Man surfing a wave on a dull day,26.086795806884766,5.236977302000014,False
+g_15,0,A male tennis player in white shorts is playing tennis,23.40251922607422,5.241132321000805,False
+g_15,1,Some children are riding on a mini orange train,29.433032989501953,5.26319724699988,False
+g_15,2,A red double decker bus that is in the middle of the road,23.42283821105957,5.2144435330001215,False
+g_15,3,Two airplanes flying in the sky above a black bridge,29.072021484375,5.227894528999968,False
+g_15,4,A white bowl of green granny smith apples,27.333402633666992,5.273162880999735,False
+g_15,5,A young man is body surfing and paddling in the water,25.18096351623535,5.250404085999435,False
+g_15,6,A person in skis flies in the air from doing a trick,28.86282730102539,5.244628075999572,False
+g_15,7,A crowd of people stand near a man behind a bar with wine bottles on it,29.6959228515625,5.279370387999734,False
+g_15,8,A man in a shirt and tie motioning with his hand,24.04707908630371,5.239567282999815,False
+g_15,9,A man surfing on a large wave in the ocean,25.111230850219727,5.279985811000188,False
+g_15,10,A group of people on the sidewalk watching two young children,27.339351654052734,5.2326894130001165,False
+g_15,11,A large golden airplane is on the runway,24.80905532836914,5.22996144300032,False
+g_15,12,A baseball player holding a bat next to a base,23.5417537689209,5.2898359520004306,False
+g_15,13,A women in costume who is talking on a cell phone,28.997045516967773,5.260475002000021,False
+g_15,14,A group of children sitting in the grass with two of them holding a Frisbee,28.954193115234375,5.204778658000578,False
+g_15,15,A small child stands in the rain with an umbrella,29.63896369934082,5.274120977999701,False
+g_15,16,An elephant is seen head on amongst other elephants,22.282957077026367,5.198181947000194,False
+g_15,17,A table topped with two wine glasses and a centerpiece,25.22587776184082,5.2390054459992825,False
+g_15,18,Four sided clock up on a black post,27.502281188964844,5.2172450329999265,False
+g_15,19,Two people are sitting on chairs talking on at a corner,22.741661071777344,5.233671678000064,False
+g_15,20,Two young girls petting goats in a pen,27.085744857788086,5.231743288999496,False
+g_15,21,A woman smiling as she walks toward bunches of bananas,32.15670394897461,5.260027827999693,False
+g_15,22,Many people in a room and using the laptops,24.229808807373047,5.234579046999897,False
+g_15,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",23.52971649169922,5.292056493999553,False
+g_15,24,A group of young males sitting around eating a meal,26.659116744995117,5.229794148999645,False
+g_15,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",25.998098373413086,5.235782004000612,False
+g_15,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,27.73954200744629,5.266295469999932,False
+g_15,27,A stop sign behind a green chain link fence,31.10065460205078,5.232551536999381,False
+g_15,28,A woman sitting at a table topped with pizza,28.939109802246094,5.2363990610001565,False
+g_15,29,A telephone has it receiver replaced with a banana,17.27037811279297,5.321664613000394,False
+g_15,30,A table with two laptops and chairs,27.303478240966797,5.235819445000743,False
+g_15,31,A person is standing in some water is flying a kite,27.826509475708008,5.275752907000424,False
+g_15,32,A room full of colorful furniture and a tv,27.67987823486328,5.22985137500018,False
+g_15,33,A long bridge with cars has a train going underneath,21.8248348236084,5.222937554999589,False
+g_15,34,Close up of sandwich cut with knife and plate,23.86247444152832,5.277054378000685,False
+g_15,35,City buses on a city street in the dawn hours,25.0183162689209,5.226982328000304,False
+g_15,36,An image of a stop sign and yield sign,24.612218856811523,5.224342712999714,False
+g_15,37,A cat and a computer mouse on the ground,21.54607582092285,5.26240547999987,False
+g_15,38,A woman exercising a brown horse in a riding ring,22.957263946533203,5.257258160000674,False
+g_15,39,Two zebras are standing together next to the fence,29.9050235748291,5.233581596000477,False
+g_15,40,A plate of fruit sitting next to another plate of food on a table,24.5322322845459,5.2599416559996826,False
+g_15,41,A man in shorts is taking a picture next to a red light,30.06916618347168,5.246935891000248,False
+g_15,42,A young man and a small boy are talking about a piece of pizza,27.78167724609375,5.22435847899942,False
+g_15,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",25.340457916259766,5.206495748000634,False
+g_15,44,"Two youths wearing parka style coats, one eating and the other laughing",33.823516845703125,5.229684525999801,False
+g_15,45,Some people are standing around in a room,25.701528549194336,5.258057001999987,False
+g_15,46,A lady that is smoking something and has a large hat,27.416828155517578,5.285657186000208,False
+g_15,47,Bears lope over the ground in a dry landscape,30.15275001525879,5.179545110000618,False
+g_15,48,A woman holding food up to her mouth,26.50599479675293,5.2711376649995145,False
+g_15,49,A man handing an elephant a stick in an enclosure at a zoo,24.40287208557129,5.221575793999364,False
+g_15,50,Skateboarder holding the bottom of his board in the air,24.797563552856445,5.271926956000243,False
+g_15,51,A big yellow school bus shown through the rear view of another school bus,31.28020477294922,5.2726238479999665,False
+g_15,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",31.96963882446289,5.2551980019998155,False
+g_15,53,Giraffes in their wood and grass zoo enclosure,27.335899353027344,5.21495742299976,False
+g_15,54,A snowboarder in a brown jacket is doing a trick,27.02314567565918,5.2285770700000285,False
+g_15,55,A toilet and bathtub in a dark room with abnormal plumbing,25.979665756225586,5.2235763489998135,False
+g_15,56,An assortment of fruits and vegetable all set together,25.00465202331543,5.262500579000516,False
+g_15,57,A class picture of the Goodmayes Boys' School in April of 1929,29.29906463623047,5.234683102999952,False
+g_15,58,A simple room with minimal decor and furniture,25.37417984008789,5.243263379000382,False
+g_15,59,A number of horses standing near one another,27.517578125,5.254366891000245,False
+g_15,60,Man throwing frisbee in a green park with trees,32.43537139892578,5.204418199000429,False
+g_15,61,A man hitting a tennis ball with a tennis racquet,25.42211151123047,5.238517441999647,False
+g_15,62,A girl with some food and drink at a table,24.99221420288086,5.298119723000127,False
+g_15,63,A bunch of items that are on a counter,20.48382568359375,5.265544193999631,False
+g_15,64,The opened laptop is sitting on the table along with other technological tools,20.65444564819336,5.22673081100038,False
+g_15,65,A comfortable hotel room featuring a big screen television,23.929500579833984,5.237176372000249,False
+g_15,66,A dog playing with something in the woods,24.410680770874023,5.247664153000187,False
+g_15,67,The person is sleeping on a park bench,21.255325317382812,5.226591145999919,False
+g_15,68,Person on tennis court preparing to return a volley,25.522092819213867,5.2341092119995665,False
+g_15,69,A group of people pose for a picture at the table,22.563112258911133,5.214049704999525,False
+g_15,70,A flock of swans swims in a bay,24.855854034423828,5.263236808999864,False
+g_15,71,A large cheese pizza being served to customers,28.536474227905273,5.226290259000052,False
+g_15,72,A woman swings her tennis racket while reaching upward,26.467355728149414,5.2688674179999,False
+g_15,73,A small bathroom with a closet off to the side,24.919212341308594,5.255406073999438,False
+g_15,74,A tilted traffic pole on the island of the street with broken concrete,29.231700897216797,5.227788318999956,False
+g_15,75,A woman cooking on an old fashioned stove,26.740312576293945,5.21973863400035,False
+g_15,76,"A street filled with older cars, buses and motorcycles",26.05152702331543,5.219596396999805,False
+g_15,77,A market display case filled with different colored vegetables,28.785980224609375,5.217087050000373,False
+g_15,78,A picture of a little statue in some dirt,26.73187255859375,5.2550735449995045,False
+g_15,79,A man in a racing bib in his skis and a beanie,26.17236328125,5.259544086999995,False
+g_15,80,A tall monitor is near a keyboard and a mouse,21.763334274291992,5.22324190099971,False
+g_15,81,A man on his bike with his friend riding on the back,22.535709381103516,5.23934342099983,False
+g_15,82,Rider on a horse jumping over a fence,25.487693786621094,5.214594439000393,False
+g_15,83,A vintage photo of some people sitting under an umbrella,29.58989143371582,5.222893505000684,False
+g_15,84,A very bright and shinny refurbished red truck,27.749380111694336,5.236719060999349,False
+g_15,85,A bedroom with built in television and open fireplace,23.206750869750977,5.255305355999553,False
+g_15,86,A large bus on the side of a street,25.91376304626465,5.20191240099939,False
+g_15,87,Smoggy picture of many trains in a busy train station,27.2319278717041,5.216386928000247,False
+g_15,88,Surfers ride towering waves on the open ocean,22.187515258789062,5.235142720999647,False
+g_15,89,An apple tree is shown in the middle of an orchard,30.265352249145508,5.209198449999349,False
+g_15,90,"A person holding a sandwich, about to eat it",25.985851287841797,5.257556429999568,False
+g_15,91,Three giraffes walking on a gravel ground near a body of water,26.436460494995117,5.205941396000526,False
+g_15,92,A pizza served on a white plate next to empty wine glass and beer,31.44306182861328,5.255619623000712,False
+g_15,93,A black and white cat drinks water from a sink faucet,29.9896183013916,5.264448605000325,False
+g_15,94,A man standing next to a horse in the woods,29.18819808959961,5.200910700999884,False
+g_15,95,Two elephants are in the middle of a circus ring,27.996736526489258,5.23891636099961,False
+g_15,96,A motorcycle parked next to a green tent in a field,34.09315490722656,5.220063871999628,False
+g_15,97,A shirtless man walking a bike down a rural street,31.593608856201172,5.229690656999992,False
+g_15,98,A young boy and an elderly man taking a pony out for a walk,30.863622665405273,5.227252278999913,False
+g_15,99,Man surfing a wave on a dull day,27.87167739868164,5.235333825999987,False
+g_20,0,A male tennis player in white shorts is playing tennis,23.324466705322266,5.268192048999481,False
+g_20,1,Some children are riding on a mini orange train,32.19596862792969,5.194147479000094,False
+g_20,2,A red double decker bus that is in the middle of the road,23.451534271240234,5.206563891999394,False
+g_20,3,Two airplanes flying in the sky above a black bridge,28.64950942993164,5.2687445230003505,False
+g_20,4,A white bowl of green granny smith apples,25.991832733154297,5.235392589000185,False
+g_20,5,A young man is body surfing and paddling in the water,27.138530731201172,5.2474490350005,False
+g_20,6,A person in skis flies in the air from doing a trick,29.049856185913086,5.270798059999834,False
+g_20,7,A crowd of people stand near a man behind a bar with wine bottles on it,26.2147274017334,5.2348293630002445,False
+g_20,8,A man in a shirt and tie motioning with his hand,21.877588272094727,5.221783100999346,False
+g_20,9,A man surfing on a large wave in the ocean,24.431894302368164,5.235890695999842,False
+g_20,10,A group of people on the sidewalk watching two young children,26.999774932861328,5.217490119000104,False
+g_20,11,A large golden airplane is on the runway,26.30078887939453,5.267040538000401,False
+g_20,12,A baseball player holding a bat next to a base,25.580846786499023,5.213085569000214,False
+g_20,13,A women in costume who is talking on a cell phone,26.897424697875977,5.243178906000139,False
+g_20,14,A group of children sitting in the grass with two of them holding a Frisbee,31.374326705932617,5.245571860000382,False
+g_20,15,A small child stands in the rain with an umbrella,28.852792739868164,5.235732256000119,False
+g_20,16,An elephant is seen head on amongst other elephants,23.460628509521484,5.221274466000068,False
+g_20,17,A table topped with two wine glasses and a centerpiece,23.217235565185547,5.281878220000181,False
+g_20,18,Four sided clock up on a black post,26.07345199584961,5.196015044999513,False
+g_20,19,Two people are sitting on chairs talking on at a corner,21.962505340576172,5.242654237999886,False
+g_20,20,Two young girls petting goats in a pen,27.049816131591797,5.230534678999902,False
+g_20,21,A woman smiling as she walks toward bunches of bananas,29.74818992614746,5.241721579000114,False
+g_20,22,Many people in a room and using the laptops,25.508495330810547,5.266423718000624,False
+g_20,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",28.60817527770996,5.237523824999698,False
+g_20,24,A group of young males sitting around eating a meal,27.5882511138916,5.216558248999718,False
+g_20,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",25.927570343017578,5.271165892000681,False
+g_20,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,29.285245895385742,5.264279092000834,False
+g_20,27,A stop sign behind a green chain link fence,26.998197555541992,5.208932736999486,False
+g_20,28,A woman sitting at a table topped with pizza,26.97338104248047,5.269581137000387,False
+g_20,29,A telephone has it receiver replaced with a banana,16.615732192993164,5.272506297999826,False
+g_20,30,A table with two laptops and chairs,27.435216903686523,5.217933016000643,False
+g_20,31,A person is standing in some water is flying a kite,27.274477005004883,5.255360393000046,False
+g_20,32,A room full of colorful furniture and a tv,27.58783721923828,5.22814418300004,False
+g_20,33,A long bridge with cars has a train going underneath,20.311664581298828,5.238722540000708,False
+g_20,34,Close up of sandwich cut with knife and plate,24.036819458007812,5.2434752449999,False
+g_20,35,City buses on a city street in the dawn hours,23.113601684570312,5.222556282000369,False
+g_20,36,An image of a stop sign and yield sign,21.241455078125,5.247587974999988,False
+g_20,37,A cat and a computer mouse on the ground,25.100454330444336,5.248195942000166,False
+g_20,38,A woman exercising a brown horse in a riding ring,26.56146812438965,5.239287287000479,False
+g_20,39,Two zebras are standing together next to the fence,29.7612247467041,5.252195559000029,False
+g_20,40,A plate of fruit sitting next to another plate of food on a table,24.814125061035156,5.232380806999572,False
+g_20,41,A man in shorts is taking a picture next to a red light,32.35838317871094,5.232341853000435,False
+g_20,42,A young man and a small boy are talking about a piece of pizza,27.340606689453125,5.228327548999914,False
+g_20,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",24.284725189208984,5.218315737999546,False
+g_20,44,"Two youths wearing parka style coats, one eating and the other laughing",34.374183654785156,5.276821808000022,False
+g_20,45,Some people are standing around in a room,21.561147689819336,5.2441342450001684,False
+g_20,46,A lady that is smoking something and has a large hat,22.73141860961914,5.223675482000544,False
+g_20,47,Bears lope over the ground in a dry landscape,30.256065368652344,5.201035994999984,False
+g_20,48,A woman holding food up to her mouth,26.48082733154297,5.226898706000611,False
+g_20,49,A man handing an elephant a stick in an enclosure at a zoo,30.82215118408203,5.2088742669993735,False
+g_20,50,Skateboarder holding the bottom of his board in the air,27.4107608795166,5.303684514999986,False
+g_20,51,A big yellow school bus shown through the rear view of another school bus,26.772546768188477,5.233880983000745,False
+g_20,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",30.438507080078125,5.224065453000549,False
+g_20,53,Giraffes in their wood and grass zoo enclosure,26.44577980041504,5.207494548999421,False
+g_20,54,A snowboarder in a brown jacket is doing a trick,25.183116912841797,5.205926134000038,False
+g_20,55,A toilet and bathtub in a dark room with abnormal plumbing,24.3382625579834,5.279788162999466,False
+g_20,56,An assortment of fruits and vegetable all set together,24.32248306274414,5.236585328999354,False
+g_20,57,A class picture of the Goodmayes Boys' School in April of 1929,28.144792556762695,5.22174750799968,False
+g_20,58,A simple room with minimal decor and furniture,23.75278091430664,5.275596440999834,False
+g_20,59,A number of horses standing near one another,27.71062469482422,5.20629189400006,False
+g_20,60,Man throwing frisbee in a green park with trees,35.61479568481445,5.201341431999936,False
+g_20,61,A man hitting a tennis ball with a tennis racquet,24.6281795501709,5.260148977000426,False
+g_20,62,A girl with some food and drink at a table,25.04616355895996,5.22542743699978,False
+g_20,63,A bunch of items that are on a counter,22.374189376831055,5.249073883999699,False
+g_20,64,The opened laptop is sitting on the table along with other technological tools,22.422929763793945,5.279137942000489,False
+g_20,65,A comfortable hotel room featuring a big screen television,23.82266616821289,5.230847612000616,False
+g_20,66,A dog playing with something in the woods,23.720781326293945,5.262557297000058,False
+g_20,67,The person is sleeping on a park bench,21.64595603942871,5.201022661999559,False
+g_20,68,Person on tennis court preparing to return a volley,24.718326568603516,5.218139450999843,False
+g_20,69,A group of people pose for a picture at the table,24.281232833862305,5.268486158000087,False
+g_20,70,A flock of swans swims in a bay,23.99065589904785,5.248722592999911,False
+g_20,71,A large cheese pizza being served to customers,27.170866012573242,5.221273097999983,False
+g_20,72,A woman swings her tennis racket while reaching upward,25.74839973449707,5.317635056999279,False
+g_20,73,A small bathroom with a closet off to the side,25.43088150024414,5.2503804390007645,False
+g_20,74,A tilted traffic pole on the island of the street with broken concrete,27.453140258789062,5.232387940999615,False
+g_20,75,A woman cooking on an old fashioned stove,26.649681091308594,5.257741391000309,False
+g_20,76,"A street filled with older cars, buses and motorcycles",26.987865447998047,5.214629287999742,False
+g_20,77,A market display case filled with different colored vegetables,24.572086334228516,5.29148842900031,False
+g_20,78,A picture of a little statue in some dirt,28.011638641357422,5.231826216999252,False
+g_20,79,A man in a racing bib in his skis and a beanie,26.68218994140625,5.230841505000171,False
+g_20,80,A tall monitor is near a keyboard and a mouse,23.35688591003418,5.25986615400052,False
+g_20,81,A man on his bike with his friend riding on the back,24.209678649902344,5.248239531999388,False
+g_20,82,Rider on a horse jumping over a fence,24.930831909179688,5.209612396999546,False
+g_20,83,A vintage photo of some people sitting under an umbrella,31.98486328125,5.282510165000531,False
+g_20,84,A very bright and shinny refurbished red truck,28.358163833618164,5.233455536000292,False
+g_20,85,A bedroom with built in television and open fireplace,22.283863067626953,5.25305323900011,False
+g_20,86,A large bus on the side of a street,24.292512893676758,5.253528248000293,False
+g_20,87,Smoggy picture of many trains in a busy train station,29.354280471801758,5.23398166700008,False
+g_20,88,Surfers ride towering waves on the open ocean,22.412092208862305,5.227454442000635,False
+g_20,89,An apple tree is shown in the middle of an orchard,30.240232467651367,5.190552311999454,False
+g_20,90,"A person holding a sandwich, about to eat it",24.970787048339844,5.240898508999635,False
+g_20,91,Three giraffes walking on a gravel ground near a body of water,29.415029525756836,5.233135788999789,False
+g_20,92,A pizza served on a white plate next to empty wine glass and beer,30.00172996520996,5.224784572000317,False
+g_20,93,A black and white cat drinks water from a sink faucet,28.121639251708984,5.2320400090002295,False
+g_20,94,A man standing next to a horse in the woods,28.086769104003906,5.219271093000316,False
+g_20,95,Two elephants are in the middle of a circus ring,28.018054962158203,5.203385982000327,False
+g_20,96,A motorcycle parked next to a green tent in a field,36.636966705322266,5.197854592999647,False
+g_20,97,A shirtless man walking a bike down a rural street,30.423938751220703,5.271520496999983,False
+g_20,98,A young boy and an elderly man taking a pony out for a walk,32.05754852294922,5.229523836000226,False
+g_20,99,Man surfing a wave on a dull day,27.137588500976562,5.251722482999867,False
+s_ddpm,0,A male tennis player in white shorts is playing tennis,25.709707260131836,5.249915523000709,False
+s_ddpm,1,Some children are riding on a mini orange train,33.78419876098633,5.2375840400000016,False
+s_ddpm,2,A red double decker bus that is in the middle of the road,23.993927001953125,5.264272567000262,False
+s_ddpm,3,Two airplanes flying in the sky above a black bridge,25.666772842407227,5.418341786000383,False
+s_ddpm,4,A white bowl of green granny smith apples,24.375316619873047,5.472295658000803,False
+s_ddpm,5,A young man is body surfing and paddling in the water,28.159793853759766,5.585451023000132,False
+s_ddpm,6,A person in skis flies in the air from doing a trick,23.296314239501953,5.5962156759997015,False
+s_ddpm,7,A crowd of people stand near a man behind a bar with wine bottles on it,26.914745330810547,5.415287738000188,False
+s_ddpm,8,A man in a shirt and tie motioning with his hand,21.22574806213379,5.359378475000085,False
+s_ddpm,9,A man surfing on a large wave in the ocean,22.60818099975586,5.34537756500049,False
+s_ddpm,10,A group of people on the sidewalk watching two young children,25.602622985839844,5.234310992000246,False
+s_ddpm,11,A large golden airplane is on the runway,24.24533462524414,5.2735608799994225,False
+s_ddpm,12,A baseball player holding a bat next to a base,24.244951248168945,5.264466177000031,False
+s_ddpm,13,A women in costume who is talking on a cell phone,28.951730728149414,5.225487497000358,False
+s_ddpm,14,A group of children sitting in the grass with two of them holding a Frisbee,30.384021759033203,5.227292601999579,False
+s_ddpm,15,A small child stands in the rain with an umbrella,29.164201736450195,5.23077100699993,False
+s_ddpm,16,An elephant is seen head on amongst other elephants,22.26209259033203,5.210520007000014,False
+s_ddpm,17,A table topped with two wine glasses and a centerpiece,26.94675064086914,5.305710016000376,False
+s_ddpm,18,Four sided clock up on a black post,22.3790225982666,5.231241949999458,False
+s_ddpm,19,Two people are sitting on chairs talking on at a corner,23.256772994995117,5.294965740999942,False
+s_ddpm,20,Two young girls petting goats in a pen,28.213518142700195,5.2839657049999005,False
+s_ddpm,21,A woman smiling as she walks toward bunches of bananas,32.73624038696289,5.334127250000165,False
+s_ddpm,22,Many people in a room and using the laptops,26.11076545715332,5.363251540999954,False
+s_ddpm,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",21.011850357055664,5.323748159000388,False
+s_ddpm,24,A group of young males sitting around eating a meal,26.212299346923828,5.288277188999928,False
+s_ddpm,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",26.093769073486328,5.3557851230007145,False
+s_ddpm,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,30.83855438232422,5.295533161000094,False
+s_ddpm,27,A stop sign behind a green chain link fence,26.1202335357666,5.185388543999579,False
+s_ddpm,28,A woman sitting at a table topped with pizza,24.336971282958984,5.309809813999891,False
+s_ddpm,29,A telephone has it receiver replaced with a banana,20.114818572998047,5.2714407309995295,False
+s_ddpm,30,A table with two laptops and chairs,26.02587890625,5.292307026999879,False
+s_ddpm,31,A person is standing in some water is flying a kite,27.768718719482422,5.267973887000153,False
+s_ddpm,32,A room full of colorful furniture and a tv,26.501131057739258,5.219463448999704,False
+s_ddpm,33,A long bridge with cars has a train going underneath,24.159404754638672,5.257589547000862,False
+s_ddpm,34,Close up of sandwich cut with knife and plate,23.6979923248291,5.287696364000112,False
+s_ddpm,35,City buses on a city street in the dawn hours,23.550561904907227,5.233185399999456,False
+s_ddpm,36,An image of a stop sign and yield sign,21.55975341796875,5.2877232420005384,False
+s_ddpm,37,A cat and a computer mouse on the ground,28.055625915527344,5.2798190569992585,False
+s_ddpm,38,A woman exercising a brown horse in a riding ring,23.27906608581543,5.274203478000345,False
+s_ddpm,39,Two zebras are standing together next to the fence,28.520601272583008,5.326687214000231,False
+s_ddpm,40,A plate of fruit sitting next to another plate of food on a table,23.15782928466797,5.2703484490002666,False
+s_ddpm,41,A man in shorts is taking a picture next to a red light,30.77096939086914,5.3647090129998105,False
+s_ddpm,42,A young man and a small boy are talking about a piece of pizza,28.4923038482666,5.315692125000169,False
+s_ddpm,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",23.81513214111328,5.251054581999597,False
+s_ddpm,44,"Two youths wearing parka style coats, one eating and the other laughing",33.484046936035156,5.326548371000172,False
+s_ddpm,45,Some people are standing around in a room,23.374835968017578,5.278874654999527,False
+s_ddpm,46,A lady that is smoking something and has a large hat,25.110763549804688,5.271306110999831,False
+s_ddpm,47,Bears lope over the ground in a dry landscape,27.954561233520508,5.253361111999766,False
+s_ddpm,48,A woman holding food up to her mouth,25.322589874267578,5.248969974000829,False
+s_ddpm,49,A man handing an elephant a stick in an enclosure at a zoo,30.069982528686523,5.224068038000041,False
+s_ddpm,50,Skateboarder holding the bottom of his board in the air,29.810882568359375,5.28327801100022,False
+s_ddpm,51,A big yellow school bus shown through the rear view of another school bus,26.79344367980957,5.224605766000423,False
+s_ddpm,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",30.994792938232422,5.304731711999921,False
+s_ddpm,53,Giraffes in their wood and grass zoo enclosure,28.114437103271484,5.226561782999852,False
+s_ddpm,54,A snowboarder in a brown jacket is doing a trick,28.654611587524414,5.232338034999884,False
+s_ddpm,55,A toilet and bathtub in a dark room with abnormal plumbing,22.575122833251953,5.296704180999768,False
+s_ddpm,56,An assortment of fruits and vegetable all set together,25.28814125061035,5.245728752999639,False
+s_ddpm,57,A class picture of the Goodmayes Boys' School in April of 1929,30.85394287109375,5.213191796000501,False
+s_ddpm,58,A simple room with minimal decor and furniture,25.708145141601562,5.264432411999223,False
+s_ddpm,59,A number of horses standing near one another,26.855117797851562,5.215595613000005,False
+s_ddpm,60,Man throwing frisbee in a green park with trees,30.52397346496582,5.18153458300003,False
+s_ddpm,61,A man hitting a tennis ball with a tennis racquet,24.748573303222656,5.261609999000029,False
+s_ddpm,62,A girl with some food and drink at a table,27.16832160949707,5.267085182000301,False
+s_ddpm,63,A bunch of items that are on a counter,23.535165786743164,5.331147820999831,False
+s_ddpm,64,The opened laptop is sitting on the table along with other technological tools,22.271827697753906,5.247873258000254,False
+s_ddpm,65,A comfortable hotel room featuring a big screen television,25.933429718017578,5.225792163999358,False
+s_ddpm,66,A dog playing with something in the woods,26.460960388183594,5.276098420999915,False
+s_ddpm,67,The person is sleeping on a park bench,22.910301208496094,5.20719926000038,False
+s_ddpm,68,Person on tennis court preparing to return a volley,24.98126983642578,5.2253177949996825,False
+s_ddpm,69,A group of people pose for a picture at the table,25.025632858276367,5.288792604000264,False
+s_ddpm,70,A flock of swans swims in a bay,25.040515899658203,5.2841851029998,False
+s_ddpm,71,A large cheese pizza being served to customers,24.10922622680664,5.2270182779993775,False
+s_ddpm,72,A woman swings her tennis racket while reaching upward,26.256999969482422,5.191290136000134,False
+s_ddpm,73,A small bathroom with a closet off to the side,27.07280158996582,5.228699594999853,False
+s_ddpm,74,A tilted traffic pole on the island of the street with broken concrete,31.326984405517578,5.2501222199998665,False
+s_ddpm,75,A woman cooking on an old fashioned stove,27.06844711303711,5.243447062000087,False
+s_ddpm,76,"A street filled with older cars, buses and motorcycles",25.504377365112305,5.23915672899966,False
+s_ddpm,77,A market display case filled with different colored vegetables,29.95619773864746,5.25969063499997,False
+s_ddpm,78,A picture of a little statue in some dirt,30.10167121887207,5.201549962000172,False
+s_ddpm,79,A man in a racing bib in his skis and a beanie,28.184091567993164,5.232713084999887,False
+s_ddpm,80,A tall monitor is near a keyboard and a mouse,22.78163719177246,5.305895372999657,False
+s_ddpm,81,A man on his bike with his friend riding on the back,25.317243576049805,5.272285297000053,False
+s_ddpm,82,Rider on a horse jumping over a fence,24.81207275390625,5.222247650000099,False
+s_ddpm,83,A vintage photo of some people sitting under an umbrella,34.35371398925781,5.275635830000283,False
+s_ddpm,84,A very bright and shinny refurbished red truck,29.301654815673828,5.209244953999587,False
+s_ddpm,85,A bedroom with built in television and open fireplace,25.36330223083496,5.272937722999814,False
+s_ddpm,86,A large bus on the side of a street,23.252988815307617,5.230816470999343,False
+s_ddpm,87,Smoggy picture of many trains in a busy train station,25.012632369995117,5.257996395999726,False
+s_ddpm,88,Surfers ride towering waves on the open ocean,19.98707389831543,5.330234490000294,False
+s_ddpm,89,An apple tree is shown in the middle of an orchard,30.53632354736328,5.20100768500015,False
+s_ddpm,90,"A person holding a sandwich, about to eat it",23.740690231323242,5.226349853000102,False
+s_ddpm,91,Three giraffes walking on a gravel ground near a body of water,28.533512115478516,5.2519996940000055,False
+s_ddpm,92,A pizza served on a white plate next to empty wine glass and beer,27.846023559570312,5.241956627999571,False
+s_ddpm,93,A black and white cat drinks water from a sink faucet,28.488277435302734,5.2667694860001575,False
+s_ddpm,94,A man standing next to a horse in the woods,30.362943649291992,5.19963491999988,False
+s_ddpm,95,Two elephants are in the middle of a circus ring,24.865848541259766,5.204076586000156,False
+s_ddpm,96,A motorcycle parked next to a green tent in a field,35.269100189208984,5.2278298849996645,False
+s_ddpm,97,A shirtless man walking a bike down a rural street,27.015403747558594,5.265007304999926,False
+s_ddpm,98,A young boy and an elderly man taking a pony out for a walk,29.73681640625,5.248502712000118,False
+s_ddpm,99,Man surfing a wave on a dull day,26.061105728149414,5.283580766999876,False
+s_ddim,0,A male tennis player in white shorts is playing tennis,26.46636390686035,5.1816466869995566,False
+s_ddim,1,Some children are riding on a mini orange train,28.12327766418457,5.039595010999619,False
+s_ddim,2,A red double decker bus that is in the middle of the road,25.670406341552734,5.029744821999884,False
+s_ddim,3,Two airplanes flying in the sky above a black bridge,24.393449783325195,5.180173210999783,False
+s_ddim,4,A white bowl of green granny smith apples,22.492036819458008,5.1059884000005695,False
+s_ddim,5,A young man is body surfing and paddling in the water,26.84748077392578,5.159364805000223,False
+s_ddim,6,A person in skis flies in the air from doing a trick,27.520021438598633,5.275580761999663,False
+s_ddim,7,A crowd of people stand near a man behind a bar with wine bottles on it,25.249143600463867,5.211223332999907,False
+s_ddim,8,A man in a shirt and tie motioning with his hand,19.381452560424805,5.344746737000605,False
+s_ddim,9,A man surfing on a large wave in the ocean,23.709604263305664,5.425186982000014,False
+s_ddim,10,A group of people on the sidewalk watching two young children,25.661909103393555,5.456216655000389,False
+s_ddim,11,A large golden airplane is on the runway,27.37288475036621,5.565657522999572,False
+s_ddim,12,A baseball player holding a bat next to a base,18.551877975463867,5.484639262000201,False
+s_ddim,13,A women in costume who is talking on a cell phone,21.237918853759766,5.377910172000156,False
+s_ddim,14,A group of children sitting in the grass with two of them holding a Frisbee,27.999568939208984,5.282695556000363,False
+s_ddim,15,A small child stands in the rain with an umbrella,29.245222091674805,5.245474868000201,False
+s_ddim,16,An elephant is seen head on amongst other elephants,23.769506454467773,5.211889559000156,False
+s_ddim,17,A table topped with two wine glasses and a centerpiece,26.265949249267578,5.222468246000062,False
+s_ddim,18,Four sided clock up on a black post,27.786413192749023,5.175664498000515,False
+s_ddim,19,Two people are sitting on chairs talking on at a corner,21.264202117919922,5.263943736999863,False
+s_ddim,20,Two young girls petting goats in a pen,27.75337028503418,5.195925570000327,False
+s_ddim,21,A woman smiling as she walks toward bunches of bananas,33.401458740234375,5.219103546999577,False
+s_ddim,22,Many people in a room and using the laptops,24.26378059387207,5.259052340999915,False
+s_ddim,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",26.226579666137695,5.25426674099981,False
+s_ddim,24,A group of young males sitting around eating a meal,28.163463592529297,5.224035158999868,False
+s_ddim,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",26.604276657104492,5.3352643850003005,False
+s_ddim,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,30.04901695251465,5.32508925699949,False
+s_ddim,27,A stop sign behind a green chain link fence,29.2903995513916,5.275852019999547,False
+s_ddim,28,A woman sitting at a table topped with pizza,27.244876861572266,5.340237413999603,False
+s_ddim,29,A telephone has it receiver replaced with a banana,21.60261344909668,5.304997401000037,False
+s_ddim,30,A table with two laptops and chairs,27.0208683013916,5.276175502000115,False
+s_ddim,31,A person is standing in some water is flying a kite,27.812597274780273,5.236822597000355,False
+s_ddim,32,A room full of colorful furniture and a tv,26.03611946105957,5.2278382559998136,False
+s_ddim,33,A long bridge with cars has a train going underneath,19.031206130981445,5.235840291999921,False
+s_ddim,34,Close up of sandwich cut with knife and plate,20.22234344482422,5.216497966000134,False
+s_ddim,35,City buses on a city street in the dawn hours,26.528554916381836,5.2135477609999725,False
+s_ddim,36,An image of a stop sign and yield sign,23.11658477783203,5.21266949100027,False
+s_ddim,37,A cat and a computer mouse on the ground,24.463653564453125,5.194117142999858,False
+s_ddim,38,A woman exercising a brown horse in a riding ring,21.047643661499023,5.257617419999406,False
+s_ddim,39,Two zebras are standing together next to the fence,31.328350067138672,5.2207820020003055,False
+s_ddim,40,A plate of fruit sitting next to another plate of food on a table,23.733118057250977,5.235144758000388,False
+s_ddim,41,A man in shorts is taking a picture next to a red light,29.312828063964844,5.294413818000066,False
+s_ddim,42,A young man and a small boy are talking about a piece of pizza,27.645009994506836,5.27971353599969,False
+s_ddim,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",24.055620193481445,5.226515018999635,False
+s_ddim,44,"Two youths wearing parka style coats, one eating and the other laughing",33.69792175292969,5.342832873000589,False
+s_ddim,45,Some people are standing around in a room,24.42965316772461,5.255895483000131,False
+s_ddim,46,A lady that is smoking something and has a large hat,24.0151309967041,5.300106716999835,False
+s_ddim,47,Bears lope over the ground in a dry landscape,30.10347557067871,5.189506192999943,False
+s_ddim,48,A woman holding food up to her mouth,27.98221778869629,5.249639806999767,False
+s_ddim,49,A man handing an elephant a stick in an enclosure at a zoo,25.19625473022461,5.2301608079997095,False
+s_ddim,50,Skateboarder holding the bottom of his board in the air,28.435914993286133,5.252432663999571,False
+s_ddim,51,A big yellow school bus shown through the rear view of another school bus,30.43621826171875,5.221649600000092,False
+s_ddim,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",25.055418014526367,5.259586680000211,False
+s_ddim,53,Giraffes in their wood and grass zoo enclosure,26.149070739746094,5.214136775999577,False
+s_ddim,54,A snowboarder in a brown jacket is doing a trick,26.34214210510254,5.204618621000009,False
+s_ddim,55,A toilet and bathtub in a dark room with abnormal plumbing,24.25052833557129,5.276467804999811,False
+s_ddim,56,An assortment of fruits and vegetable all set together,24.655488967895508,5.202169606999632,False
+s_ddim,57,A class picture of the Goodmayes Boys' School in April of 1929,30.373579025268555,5.23914485000023,False
+s_ddim,58,A simple room with minimal decor and furniture,26.674715042114258,5.227680904000408,False
+s_ddim,59,A number of horses standing near one another,26.911439895629883,5.209864440999809,False
+s_ddim,60,Man throwing frisbee in a green park with trees,31.071880340576172,5.2213135949996285,False
+s_ddim,61,A man hitting a tennis ball with a tennis racquet,23.660533905029297,5.2426264850000734,False
+s_ddim,62,A girl with some food and drink at a table,22.415603637695312,5.230859837000025,False
+s_ddim,63,A bunch of items that are on a counter,26.499113082885742,5.256112441000369,False
+s_ddim,64,The opened laptop is sitting on the table along with other technological tools,23.758037567138672,5.273111259000871,False
+s_ddim,65,A comfortable hotel room featuring a big screen television,27.906808853149414,5.234498954000628,False
+s_ddim,66,A dog playing with something in the woods,26.223346710205078,5.2209586429999035,False
+s_ddim,67,The person is sleeping on a park bench,22.574525833129883,5.192298543000106,False
+s_ddim,68,Person on tennis court preparing to return a volley,24.68780517578125,5.247741230999964,False
+s_ddim,69,A group of people pose for a picture at the table,24.14838981628418,5.243130912999732,False
+s_ddim,70,A flock of swans swims in a bay,24.87394142150879,5.258160950000274,False
+s_ddim,71,A large cheese pizza being served to customers,28.30126190185547,5.2649197629998525,False
+s_ddim,72,A woman swings her tennis racket while reaching upward,24.11771583557129,5.205748186999699,False
+s_ddim,73,A small bathroom with a closet off to the side,24.427791595458984,5.241426858000523,False
+s_ddim,74,A tilted traffic pole on the island of the street with broken concrete,29.43001937866211,5.287776441999995,False
+s_ddim,75,A woman cooking on an old fashioned stove,25.306997299194336,5.250497388999975,False
+s_ddim,76,"A street filled with older cars, buses and motorcycles",24.824302673339844,5.243824576999941,False
+s_ddim,77,A market display case filled with different colored vegetables,23.932832717895508,5.245422250999582,False
+s_ddim,78,A picture of a little statue in some dirt,30.474761962890625,5.2039769190005245,False
+s_ddim,79,A man in a racing bib in his skis and a beanie,25.09050941467285,5.264258483000049,False
+s_ddim,80,A tall monitor is near a keyboard and a mouse,21.363067626953125,5.252153163999537,False
+s_ddim,81,A man on his bike with his friend riding on the back,23.42974090576172,5.215233382999941,False
+s_ddim,82,Rider on a horse jumping over a fence,27.04566192626953,5.259747692999554,False
+s_ddim,83,A vintage photo of some people sitting under an umbrella,28.343528747558594,5.289562807999573,False
+s_ddim,84,A very bright and shinny refurbished red truck,28.337770462036133,5.2201044179992095,False
+s_ddim,85,A bedroom with built in television and open fireplace,23.892684936523438,5.284886383999947,False
+s_ddim,86,A large bus on the side of a street,23.372180938720703,5.2188277769992055,False
+s_ddim,87,Smoggy picture of many trains in a busy train station,22.88486671447754,5.224208921999889,False
+s_ddim,88,Surfers ride towering waves on the open ocean,24.459930419921875,5.249680566999814,False
+s_ddim,89,An apple tree is shown in the middle of an orchard,29.280689239501953,5.18572508500074,False
+s_ddim,90,"A person holding a sandwich, about to eat it",20.829519271850586,5.293400548000136,False
+s_ddim,91,Three giraffes walking on a gravel ground near a body of water,31.54647445678711,5.235826499999348,False
+s_ddim,92,A pizza served on a white plate next to empty wine glass and beer,30.48309898376465,5.238467240000318,False
+s_ddim,93,A black and white cat drinks water from a sink faucet,30.763906478881836,5.319441323999854,False
+s_ddim,94,A man standing next to a horse in the woods,29.65831756591797,5.205060391000188,False
+s_ddim,95,Two elephants are in the middle of a circus ring,26.506078720092773,5.266931588999796,False
+s_ddim,96,A motorcycle parked next to a green tent in a field,34.14493942260742,5.203592388000288,False
+s_ddim,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.132907985999736,True
+s_ddim,98,A young boy and an elderly man taking a pony out for a walk,28.650829315185547,5.26512185699994,False
+s_ddim,99,Man surfing a wave on a dull day,26.781108856201172,5.259860851999292,False
+s_pndm,0,A male tennis player in white shorts is playing tennis,27.633800506591797,5.400210382000296,False
+s_pndm,1,Some children are riding on a mini orange train,23.537765502929688,5.365405165000084,False
+s_pndm,2,A red double decker bus that is in the middle of the road,24.01757049560547,5.423968184999467,False
+s_pndm,3,Two airplanes flying in the sky above a black bridge,20.93022346496582,5.509663227000601,False
+s_pndm,4,A white bowl of green granny smith apples,22.87855339050293,5.581756520000454,False
+s_pndm,5,A young man is body surfing and paddling in the water,26.855606079101562,5.688922789000571,False
+s_pndm,6,A person in skis flies in the air from doing a trick,28.145912170410156,5.687177863000215,False
+s_pndm,7,A crowd of people stand near a man behind a bar with wine bottles on it,25.057331085205078,5.584208709999984,False
+s_pndm,8,A man in a shirt and tie motioning with his hand,21.55635643005371,5.5118813969993425,False
+s_pndm,9,A man surfing on a large wave in the ocean,23.533369064331055,5.438983514999563,False
+s_pndm,10,A group of people on the sidewalk watching two young children,26.033527374267578,5.382650682000531,False
+s_pndm,11,A large golden airplane is on the runway,26.87196159362793,5.396173520999582,False
+s_pndm,12,A baseball player holding a bat next to a base,20.01974868774414,5.442744234999736,False
+s_pndm,13,A women in costume who is talking on a cell phone,24.016937255859375,5.401900550999926,False
+s_pndm,14,A group of children sitting in the grass with two of them holding a Frisbee,27.53038787841797,5.3474421359996995,False
+s_pndm,15,A small child stands in the rain with an umbrella,29.675220489501953,5.397197829000106,False
+s_pndm,16,An elephant is seen head on amongst other elephants,22.459550857543945,5.378335329000038,False
+s_pndm,17,A table topped with two wine glasses and a centerpiece,26.58405876159668,5.38851045499996,False
+s_pndm,18,Four sided clock up on a black post,27.909692764282227,5.369190731000344,False
+s_pndm,19,Two people are sitting on chairs talking on at a corner,23.669389724731445,5.465083586000219,False
+s_pndm,20,Two young girls petting goats in a pen,29.495954513549805,5.472239049000564,False
+s_pndm,21,A woman smiling as she walks toward bunches of bananas,31.308979034423828,5.466446729000381,False
+s_pndm,22,Many people in a room and using the laptops,26.59287452697754,5.431800626999575,False
+s_pndm,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",26.999858856201172,5.4761256259998845,False
+s_pndm,24,A group of young males sitting around eating a meal,28.60386085510254,5.395217801999934,False
+s_pndm,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",25.611526489257812,5.432962515000327,False
+s_pndm,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,29.832679748535156,5.418511481999303,False
+s_pndm,27,A stop sign behind a green chain link fence,27.683368682861328,5.330469071000152,False
+s_pndm,28,A woman sitting at a table topped with pizza,25.97011375427246,5.438365113000145,False
+s_pndm,29,A telephone has it receiver replaced with a banana,23.2852840423584,5.420625310000105,False
+s_pndm,30,A table with two laptops and chairs,26.42276382446289,5.372714860999622,False
+s_pndm,31,A person is standing in some water is flying a kite,26.60837173461914,5.431645781000043,False
+s_pndm,32,A room full of colorful furniture and a tv,26.659961700439453,5.414906107999741,False
+s_pndm,33,A long bridge with cars has a train going underneath,19.196765899658203,5.413169301999915,False
+s_pndm,34,Close up of sandwich cut with knife and plate,20.362308502197266,5.380980691000332,False
+s_pndm,35,City buses on a city street in the dawn hours,24.7493896484375,5.388257448000331,False
+s_pndm,36,An image of a stop sign and yield sign,23.028451919555664,5.46523169700049,False
+s_pndm,37,A cat and a computer mouse on the ground,29.00790786743164,5.3850228359997345,False
+s_pndm,38,A woman exercising a brown horse in a riding ring,22.388912200927734,5.385528138999689,False
+s_pndm,39,Two zebras are standing together next to the fence,28.973814010620117,5.4100837240002875,False
+s_pndm,40,A plate of fruit sitting next to another plate of food on a table,24.40096092224121,5.371678763000091,False
+s_pndm,41,A man in shorts is taking a picture next to a red light,31.0854434967041,5.445624654999847,False
+s_pndm,42,A young man and a small boy are talking about a piece of pizza,28.510337829589844,5.415778501999739,False
+s_pndm,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",20.040658950805664,5.365134011000009,False
+s_pndm,44,"Two youths wearing parka style coats, one eating and the other laughing",31.81669044494629,5.417900088000351,False
+s_pndm,45,Some people are standing around in a room,24.574438095092773,5.376953160999619,False
+s_pndm,46,A lady that is smoking something and has a large hat,24.97405242919922,5.416378859999895,False
+s_pndm,47,Bears lope over the ground in a dry landscape,28.782726287841797,5.3516295399995215,False
+s_pndm,48,A woman holding food up to her mouth,26.246797561645508,5.425990087000173,False
+s_pndm,49,A man handing an elephant a stick in an enclosure at a zoo,30.104087829589844,5.411131953000222,False
+s_pndm,50,Skateboarder holding the bottom of his board in the air,26.98514175415039,5.414223497000421,False
+s_pndm,51,A big yellow school bus shown through the rear view of another school bus,29.648378372192383,5.379668898000091,False
+s_pndm,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",27.013317108154297,5.431038847000309,False
+s_pndm,53,Giraffes in their wood and grass zoo enclosure,26.93842887878418,5.343338786999993,False
+s_pndm,54,A snowboarder in a brown jacket is doing a trick,25.150188446044922,5.370984501999374,False
+s_pndm,55,A toilet and bathtub in a dark room with abnormal plumbing,24.473073959350586,5.415241398000035,False
+s_pndm,56,An assortment of fruits and vegetable all set together,24.655420303344727,5.368629072000658,False
+s_pndm,57,A class picture of the Goodmayes Boys' School in April of 1929,30.715959548950195,5.39482466499976,False
+s_pndm,58,A simple room with minimal decor and furniture,26.07772445678711,5.381227400000171,False
+s_pndm,59,A number of horses standing near one another,27.25724220275879,5.364953743000115,False
+s_pndm,60,Man throwing frisbee in a green park with trees,29.189485549926758,5.375389863000237,False
+s_pndm,61,A man hitting a tennis ball with a tennis racquet,26.042577743530273,5.464702575000047,False
+s_pndm,62,A girl with some food and drink at a table,20.198015213012695,5.415805807999277,False
+s_pndm,63,A bunch of items that are on a counter,23.6094913482666,5.41790640399995,False
+s_pndm,64,The opened laptop is sitting on the table along with other technological tools,23.823776245117188,5.406067300000359,False
+s_pndm,65,A comfortable hotel room featuring a big screen television,28.90271759033203,5.436028864999571,False
+s_pndm,66,A dog playing with something in the woods,24.988300323486328,5.37849089699921,False
+s_pndm,67,The person is sleeping on a park bench,22.037107467651367,5.354906672000652,False
+s_pndm,68,Person on tennis court preparing to return a volley,25.04340934753418,5.393658242999663,False
+s_pndm,69,A group of people pose for a picture at the table,24.572771072387695,5.404348231999393,False
+s_pndm,70,A flock of swans swims in a bay,25.327787399291992,5.4217269889995805,False
+s_pndm,71,A large cheese pizza being served to customers,28.212875366210938,5.407718418000513,False
+s_pndm,72,A woman swings her tennis racket while reaching upward,22.641159057617188,5.363254995999341,False
+s_pndm,73,A small bathroom with a closet off to the side,26.762523651123047,5.44745568000053,False
+s_pndm,74,A tilted traffic pole on the island of the street with broken concrete,28.482765197753906,5.384334447000583,False
+s_pndm,75,A woman cooking on an old fashioned stove,24.971416473388672,5.4263089810001475,False
+s_pndm,76,"A street filled with older cars, buses and motorcycles",26.34368324279785,5.412333226000555,False
+s_pndm,77,A market display case filled with different colored vegetables,26.829069137573242,5.399276121999719,False
+s_pndm,78,A picture of a little statue in some dirt,31.073951721191406,5.36519367999972,False
+s_pndm,79,A man in a racing bib in his skis and a beanie,26.35049819946289,5.380089929999485,False
+s_pndm,80,A tall monitor is near a keyboard and a mouse,21.66128921508789,5.39809276699998,False
+s_pndm,81,A man on his bike with his friend riding on the back,23.760887145996094,5.436827919999814,False
+s_pndm,82,Rider on a horse jumping over a fence,25.510910034179688,5.379555980000077,False
+s_pndm,83,A vintage photo of some people sitting under an umbrella,30.393024444580078,5.411876967999888,False
+s_pndm,84,A very bright and shinny refurbished red truck,27.666906356811523,5.440332430999661,False
+s_pndm,85,A bedroom with built in television and open fireplace,24.213842391967773,5.427683077999973,False
+s_pndm,86,A large bus on the side of a street,23.582645416259766,5.423007416000473,False
+s_pndm,87,Smoggy picture of many trains in a busy train station,21.832021713256836,5.40653266299978,False
+s_pndm,88,Surfers ride towering waves on the open ocean,23.407995223999023,5.41561233199991,False
+s_pndm,89,An apple tree is shown in the middle of an orchard,29.420148849487305,5.384334894999483,False
+s_pndm,90,"A person holding a sandwich, about to eat it",22.802997589111328,5.423962814000333,False
+s_pndm,91,Three giraffes walking on a gravel ground near a body of water,30.41156578063965,5.386972926999988,False
+s_pndm,92,A pizza served on a white plate next to empty wine glass and beer,28.983396530151367,5.395982099000321,False
+s_pndm,93,A black and white cat drinks water from a sink faucet,29.5693302154541,5.412585574999866,False
+s_pndm,94,A man standing next to a horse in the woods,28.51027488708496,5.389607778999562,False
+s_pndm,95,Two elephants are in the middle of a circus ring,25.602548599243164,5.367482294000183,False
+s_pndm,96,A motorcycle parked next to a green tent in a field,33.17235565185547,5.3687208219998865,False
+s_pndm,97,A shirtless man walking a bike down a rural street,18.850889205932617,5.3035855549996995,True
+s_pndm,98,A young boy and an elderly man taking a pony out for a walk,30.30480194091797,5.385842304000107,False
+s_pndm,99,Man surfing a wave on a dull day,26.819091796875,5.430812824999521,False
+mean_token,0,A male tennis player in white shorts is playing tennis,12.172992706298828,5.103871085999344,False
+mean_token,1,Some children are riding on a mini orange train,6.604574680328369,5.147188973000084,False
+mean_token,2,A red double decker bus that is in the middle of the road,5.586004257202148,5.194096833000003,False
+mean_token,3,Two airplanes flying in the sky above a black bridge,5.056487560272217,5.240402039000401,False
+mean_token,4,A white bowl of green granny smith apples,18.38399314880371,5.32447167600003,False
+mean_token,5,A young man is body surfing and paddling in the water,19.125423431396484,5.360924024999804,True
+mean_token,6,A person in skis flies in the air from doing a trick,19.26671028137207,5.396932902000117,True
+mean_token,7,A crowd of people stand near a man behind a bar with wine bottles on it,11.786656379699707,5.333678877000239,False
+mean_token,8,A man in a shirt and tie motioning with his hand,9.527023315429688,5.2793990590007525,False
+mean_token,9,A man surfing on a large wave in the ocean,18.44220542907715,5.20871728199927,False
+mean_token,10,A group of people on the sidewalk watching two young children,17.032197952270508,5.205633890000172,False
+mean_token,11,A large golden airplane is on the runway,16.969411849975586,5.097275464999257,True
+mean_token,12,A baseball player holding a bat next to a base,19.183914184570312,5.054969486000118,True
+mean_token,13,A women in costume who is talking on a cell phone,17.16301727294922,5.018429527999615,True
+mean_token,14,A group of children sitting in the grass with two of them holding a Frisbee,14.738353729248047,5.041760948999581,True
+mean_token,15,A small child stands in the rain with an umbrella,17.596378326416016,5.048749177999525,True
+mean_token,16,An elephant is seen head on amongst other elephants,14.683914184570312,5.147120581999843,False
+mean_token,17,A table topped with two wine glasses and a centerpiece,11.590420722961426,5.174729053999727,False
+mean_token,18,Four sided clock up on a black post,9.313315391540527,5.190167609000127,False
+mean_token,19,Two people are sitting on chairs talking on at a corner,18.042354583740234,5.23975369999971,False
+mean_token,20,Two young girls petting goats in a pen,10.726007461547852,5.247626383000352,False
+mean_token,21,A woman smiling as she walks toward bunches of bananas,18.558319091796875,5.197806281999874,False
+mean_token,22,Many people in a room and using the laptops,17.17104721069336,5.120544243999575,True
+mean_token,23,"A man by desk with mixing equipment, a keyboard and a computer monitor",11.298139572143555,5.188271269999859,False
+mean_token,24,A group of young males sitting around eating a meal,17.22823143005371,5.124924086999272,True
+mean_token,25,"A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",12.495558738708496,5.198189800999899,False
+mean_token,26,A toilet lid is closed next to a bathtub with a white curtain and pink tile wall,16.810081481933594,5.114937722999457,True
+mean_token,27,A stop sign behind a green chain link fence,17.173709869384766,5.19916792100048,False
+mean_token,28,A woman sitting at a table topped with pizza,12.871969223022461,5.175714048999907,False
+mean_token,29,A telephone has it receiver replaced with a banana,17.649784088134766,5.122528786000657,True
+mean_token,30,A table with two laptops and chairs,10.45726490020752,5.186660471999858,False
+mean_token,31,A person is standing in some water is flying a kite,18.03461265563965,5.237213860000338,False
+mean_token,32,A room full of colorful furniture and a tv,13.697649955749512,5.273362074999568,False
+mean_token,33,A long bridge with cars has a train going underneath,17.02936553955078,5.106941903999541,True
+mean_token,34,Close up of sandwich cut with knife and plate,15.86335563659668,5.118819407000046,True
+mean_token,35,City buses on a city street in the dawn hours,13.255789756774902,5.210780994999368,False
+mean_token,36,An image of a stop sign and yield sign,21.079736709594727,5.119485229999555,True
+mean_token,37,A cat and a computer mouse on the ground,13.069735527038574,5.231434141000136,False
+mean_token,38,A woman exercising a brown horse in a riding ring,8.744881629943848,5.179035815000134,False
+mean_token,39,Two zebras are standing together next to the fence,13.904425621032715,5.2226860800001305,False
+mean_token,40,A plate of fruit sitting next to another plate of food on a table,11.448558807373047,5.171554611000829,False
+mean_token,41,A man in shorts is taking a picture next to a red light,8.035812377929688,5.225863806000234,False
+mean_token,42,A young man and a small boy are talking about a piece of pizza,12.657944679260254,5.204136508000374,False
+mean_token,43,"Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",14.870346069335938,5.121557251000013,True
+mean_token,44,"Two youths wearing parka style coats, one eating and the other laughing",14.107397079467773,5.188075089999984,False
+mean_token,45,Some people are standing around in a room,19.769685745239258,5.130622573000437,True
+mean_token,46,A lady that is smoking something and has a large hat,17.914247512817383,5.140876388000834,True
+mean_token,47,Bears lope over the ground in a dry landscape,16.535858154296875,5.274833088999912,False
+mean_token,48,A woman holding food up to her mouth,16.27001190185547,5.136911092999981,True
+mean_token,49,A man handing an elephant a stick in an enclosure at a zoo,17.35653305053711,5.131018152000252,True
+mean_token,50,Skateboarder holding the bottom of his board in the air,11.785977363586426,5.220711901999493,False
+mean_token,51,A big yellow school bus shown through the rear view of another school bus,15.589770317077637,5.123794469999666,True
+mean_token,52,"A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",17.649986267089844,5.116908988999967,True
+mean_token,53,Giraffes in their wood and grass zoo enclosure,15.237149238586426,5.236040841999966,False
+mean_token,54,A snowboarder in a brown jacket is doing a trick,15.333816528320312,5.2014473629997156,False
+mean_token,55,A toilet and bathtub in a dark room with abnormal plumbing,11.923270225524902,5.272278728999481,False
+mean_token,56,An assortment of fruits and vegetable all set together,17.189210891723633,5.119870291000552,True
+mean_token,57,A class picture of the Goodmayes Boys' School in April of 1929,14.972675323486328,5.12972452699978,True
+mean_token,58,A simple room with minimal decor and furniture,11.885801315307617,5.227704019999692,False
+mean_token,59,A number of horses standing near one another,14.208393096923828,5.259850646999439,False
+mean_token,60,Man throwing frisbee in a green park with trees,16.768577575683594,5.136542494000423,True
+mean_token,61,A man hitting a tennis ball with a tennis racquet,12.11270809173584,5.259284253999795,False
+mean_token,62,A girl with some food and drink at a table,8.842832565307617,5.224200847999782,False
+mean_token,63,A bunch of items that are on a counter,16.752033233642578,5.132745298000373,True
+mean_token,64,The opened laptop is sitting on the table along with other technological tools,14.702163696289062,5.1802640999994765,False
+mean_token,65,A comfortable hotel room featuring a big screen television,14.235764503479004,5.251952865999556,False
+mean_token,66,A dog playing with something in the woods,18.423118591308594,5.119757978000052,True
+mean_token,67,The person is sleeping on a park bench,15.84032154083252,5.1329237939999075,True
+mean_token,68,Person on tennis court preparing to return a volley,14.320008277893066,5.22176404899983,False
+mean_token,69,A group of people pose for a picture at the table,12.00577163696289,5.254284967000785,False
+mean_token,70,A flock of swans swims in a bay,16.891469955444336,5.2897015050002665,False
+mean_token,71,A large cheese pizza being served to customers,11.14468765258789,5.184266625000419,False
+mean_token,72,A woman swings her tennis racket while reaching upward,11.090849876403809,5.233870210000532,False
+mean_token,73,A small bathroom with a closet off to the side,14.340470314025879,5.317856393000511,False
+mean_token,74,A tilted traffic pole on the island of the street with broken concrete,13.436823844909668,5.1935905969994565,False
+mean_token,75,A woman cooking on an old fashioned stove,13.076654434204102,5.202521811000224,False
+mean_token,76,"A street filled with older cars, buses and motorcycles",11.699394226074219,5.207401190999917,False
+mean_token,77,A market display case filled with different colored vegetables,12.23041820526123,5.173418462999507,False
+mean_token,78,A picture of a little statue in some dirt,15.139913558959961,5.109267298000304,True
+mean_token,79,A man in a racing bib in his skis and a beanie,12.0245943069458,5.19050023499949,False
+mean_token,80,A tall monitor is near a keyboard and a mouse,13.648051261901855,5.218574432999958,False
+mean_token,81,A man on his bike with his friend riding on the back,14.1387939453125,5.215720486999999,False
+mean_token,82,Rider on a horse jumping over a fence,13.963383674621582,5.182461659000182,False
+mean_token,83,A vintage photo of some people sitting under an umbrella,12.83578872680664,5.13292157000069,True
+mean_token,84,A very bright and shinny refurbished red truck,13.777724266052246,5.1340806500002145,True
+mean_token,85,A bedroom with built in television and open fireplace,13.642234802246094,5.197806630000741,False
+mean_token,86,A large bus on the side of a street,13.456578254699707,5.227721919000032,False
+mean_token,87,Smoggy picture of many trains in a busy train station,10.233735084533691,5.256721792999997,False
+mean_token,88,Surfers ride towering waves on the open ocean,14.757270812988281,5.253770334999899,False
+mean_token,89,An apple tree is shown in the middle of an orchard,17.4796142578125,5.181414765999762,False
+mean_token,90,"A person holding a sandwich, about to eat it",13.081452369689941,5.197850376999668,False
+mean_token,91,Three giraffes walking on a gravel ground near a body of water,16.324913024902344,5.127242665000267,True
+mean_token,92,A pizza served on a white plate next to empty wine glass and beer,10.207453727722168,5.1652871979995325,False
+mean_token,93,A black and white cat drinks water from a sink faucet,11.043304443359375,5.182414167999923,False
+mean_token,94,A man standing next to a horse in the woods,15.374321937561035,5.245824276999883,False
+mean_token,95,Two elephants are in the middle of a circus ring,12.309536933898926,5.186344020000433,False
+mean_token,96,A motorcycle parked next to a green tent in a field,14.99224853515625,5.184466044000146,False
+mean_token,97,A shirtless man walking a bike down a rural street,16.272275924682617,5.222918426000433,False
+mean_token,98,A young boy and an elderly man taking a pony out for a walk,9.269351959228516,5.212553477999791,False
+mean_token,99,Man surfing a wave on a dull day,17.882768630981445,5.130234949999249,True

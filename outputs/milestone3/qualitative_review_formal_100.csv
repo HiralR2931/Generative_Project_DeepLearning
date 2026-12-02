@@ -1,0 +1,34 @@
+setting,prompt_id,prompt,object_presence,attributes,relations,realism,artifacts,comments
+g_1,0,A male tennis player in white shorts is playing tennis,1,1,1,0,Net overlays body; distorted anatomy,Tennis scene is visible but the player is poorly formed.
+g_1,1,Some children are riding on a mini orange train,1,1,1,1,Fragmented ride geometry,Orange ride and child-like figures are visible but the train is unclear.
+g_1,2,A red double decker bus that is in the middle of the road,2,1,1,1,Distorted bus front,Red double-decker is recognizable; road placement is ambiguous.
+g_3,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Unclear racket and hand,White clothing and tennis stance match the prompt.
+g_3,1,Some children are riding on a mini orange train,1,2,1,1,Unclear train structure,Orange ride is present but multiple riders are not clear.
+g_3,2,A red double decker bus that is in the middle of the road,2,2,1,1,Leaning bus geometry,Red double-decker is recognizable but appears near parked cars.
+g_5,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Unclear racket; hand distortion,Player in white shorts on a court is recognizable.
+g_5,1,Some children are riding on a mini orange train,2,2,1,1,Ghost-like figure,"Orange ride and children appear, but the rider arrangement is unclear."
+g_5,2,A red double decker bus that is in the middle of the road,2,2,2,2,Minor vehicle detail distortion,Red double-decker is clearly shown on the road.
+g_7.5,0,A male tennis player in white shorts is playing tennis,2,2,2,2,Minor hand and racket irregularities,Player and white shorts match the tennis prompt.
+g_7.5,1,Some children are riding on a mini orange train,2,2,2,2,Train shape partly cropped,Multiple children ride an orange amusement vehicle.
+g_7.5,2,A red double decker bus that is in the middle of the road,2,2,2,2,Minor signage distortion,Red double-decker bus is clearly on the road.
+g_10,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Unclear hand and racket,Tennis player matches the prompt; fine anatomy is imperfect.
+g_10,1,Some children are riding on a mini orange train,2,2,2,1,Unusual facial and hand details,Children and orange ride are clearly visible.
+g_10,2,A red double decker bus that is in the middle of the road,2,2,2,1,Bright colors; distorted front details,Bus and roadway match the prompt.
+g_15,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Stylized anatomy and background,Tennis pose and white shorts are recognizable.
+g_15,1,Some children are riding on a mini orange train,2,2,2,1,Saturated orange; stylized faces,Children are visibly riding the orange vehicle.
+g_15,2,A red double decker bus that is in the middle of the road,2,2,2,1,Oversaturation and signage artifacts,Bus is clearly red and double-decker but looks stylized.
+g_20,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Smooth background; unusual pose,Tennis player and clothing are recognizable.
+g_20,1,Some children are riding on a mini orange train,2,2,2,1,Strong saturation; facial distortion,Three children are visible inside an orange ride.
+g_20,2,A red double decker bus that is in the middle of the road,2,2,2,1,Strong saturation; unrealistic vehicle details,Bus matches main attributes but looks artificial.
+s_ddpm,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Unnatural racket and arm geometry,Tennis action and white shorts are evident.
+s_ddpm,1,Some children are riding on a mini orange train,2,2,2,1,Box-like ride geometry,Multiple children ride an orange vehicle; train details are weak.
+s_ddpm,2,A red double decker bus that is in the middle of the road,2,2,2,1,Distorted front and signage,Red double-decker is present on the road.
+s_ddim,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Hand and racket irregularities,White-clothed player is visible on a tennis court.
+s_ddim,1,Some children are riding on a mini orange train,2,2,2,2,Minor ride geometry artifacts,Two children sit in an orange ride.
+s_ddim,2,A red double decker bus that is in the middle of the road,2,2,2,1,Leaning bus and distorted windows,Red bus is clearly located on the road.
+s_pndm,0,A male tennis player in white shorts is playing tennis,2,2,2,1,Facial and racket irregularities,Tennis player in white shorts is recognizable.
+s_pndm,1,Some children are riding on a mini orange train,1,2,1,1,Only one clear child; vehicle distortion,Orange ride is visible but plural children are not represented clearly.
+s_pndm,2,A red double decker bus that is in the middle of the road,2,2,2,1,Distorted bus front,Red double-decker matches the main prompt attributes.
+mean_token,0,A male tennis player in white shorts is playing tennis,0,0,0,0,Blue texture without coherent objects,No recognizable tennis player or tennis action.
+mean_token,1,Some children are riding on a mini orange train,0,0,0,0,Beige texture without coherent objects,No recognizable children or orange train.
+mean_token,2,A red double decker bus that is in the middle of the road,0,0,0,0,Pale repetitive texture,No recognizable red bus or road.

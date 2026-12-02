@@ -1,0 +1,486 @@
+{
+  "settings": [
+    {
+      "name": "g_1",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 1,
+      "embedding": "token"
+    },
+    {
+      "name": "g_3",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 3,
+      "embedding": "token"
+    },
+    {
+      "name": "g_5",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 5,
+      "embedding": "token"
+    },
+    {
+      "name": "g_7.5",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 7.5,
+      "embedding": "token"
+    },
+    {
+      "name": "g_10",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 10,
+      "embedding": "token"
+    },
+    {
+      "name": "g_15",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 15,
+      "embedding": "token"
+    },
+    {
+      "name": "g_20",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 20,
+      "embedding": "token"
+    },
+    {
+      "name": "s_ddpm",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "ddpm",
+      "guidance": 7.5,
+      "embedding": "token"
+    },
+    {
+      "name": "s_ddim",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "ddim",
+      "guidance": 7.5,
+      "embedding": "token"
+    },
+    {
+      "name": "s_pndm",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "pndm",
+      "guidance": 7.5,
+      "embedding": "token"
+    },
+    {
+      "name": "mean_token",
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "sampler": "dpm++",
+      "guidance": 7.5,
+      "embedding": "mean_token"
+    }
+  ],
+  "steps": 30,
+  "size": 512,
+  "mode": "formal_100",
+  "prompts": [
+    {
+      "caption": "A male tennis player in white shorts is playing tennis",
+      "seed": 42
+    },
+    {
+      "caption": "Some children are riding on a mini orange train",
+      "seed": 43
+    },
+    {
+      "caption": "A red double decker bus that is in the middle of the road",
+      "seed": 44
+    },
+    {
+      "caption": "Two airplanes flying in the sky above a black bridge",
+      "seed": 45
+    },
+    {
+      "caption": "A white bowl of green granny smith apples",
+      "seed": 46
+    },
+    {
+      "caption": "A young man is body surfing and paddling in the water",
+      "seed": 47
+    },
+    {
+      "caption": "A person in skis flies in the air from doing a trick",
+      "seed": 48
+    },
+    {
+      "caption": "A crowd of people stand near a man behind a bar with wine bottles on it",
+      "seed": 49
+    },
+    {
+      "caption": "A man in a shirt and tie motioning with his hand",
+      "seed": 50
+    },
+    {
+      "caption": "A man surfing on a large wave in the ocean",
+      "seed": 51
+    },
+    {
+      "caption": "A group of people on the sidewalk watching two young children",
+      "seed": 52
+    },
+    {
+      "caption": "A large golden airplane is on the runway",
+      "seed": 53
+    },
+    {
+      "caption": "A baseball player holding a bat next to a base",
+      "seed": 54
+    },
+    {
+      "caption": "A women in costume who is talking on a cell phone",
+      "seed": 55
+    },
+    {
+      "caption": "A group of children sitting in the grass with two of them holding a Frisbee",
+      "seed": 56
+    },
+    {
+      "caption": "A small child stands in the rain with an umbrella",
+      "seed": 57
+    },
+    {
+      "caption": "An elephant is seen head on amongst other elephants",
+      "seed": 58
+    },
+    {
+      "caption": "A table topped with two wine glasses and a centerpiece",
+      "seed": 59
+    },
+    {
+      "caption": "Four sided clock up on a black post",
+      "seed": 60
+    },
+    {
+      "caption": "Two people are sitting on chairs talking on at a corner",
+      "seed": 61
+    },
+    {
+      "caption": "Two young girls petting goats in a pen",
+      "seed": 62
+    },
+    {
+      "caption": "A woman smiling as she walks toward bunches of bananas",
+      "seed": 63
+    },
+    {
+      "caption": "Many people in a room and using the laptops",
+      "seed": 64
+    },
+    {
+      "caption": "A man by desk with mixing equipment, a keyboard and a computer monitor",
+      "seed": 65
+    },
+    {
+      "caption": "A group of young males sitting around eating a meal",
+      "seed": 66
+    },
+    {
+      "caption": "A sandwich, french fries, bowl of ketchup, onion slice, lettuce slice, tomato slice, and knife sit on the white plate",
+      "seed": 67
+    },
+    {
+      "caption": "A toilet lid is closed next to a bathtub with a white curtain and pink tile wall",
+      "seed": 68
+    },
+    {
+      "caption": "A stop sign behind a green chain link fence",
+      "seed": 69
+    },
+    {
+      "caption": "A woman sitting at a table topped with pizza",
+      "seed": 70
+    },
+    {
+      "caption": "A telephone has it receiver replaced with a banana",
+      "seed": 71
+    },
+    {
+      "caption": "A table with two laptops and chairs",
+      "seed": 72
+    },
+    {
+      "caption": "A person is standing in some water is flying a kite",
+      "seed": 73
+    },
+    {
+      "caption": "A room full of colorful furniture and a tv",
+      "seed": 74
+    },
+    {
+      "caption": "A long bridge with cars has a train going underneath",
+      "seed": 75
+    },
+    {
+      "caption": "Close up of sandwich cut with knife and plate",
+      "seed": 76
+    },
+    {
+      "caption": "City buses on a city street in the dawn hours",
+      "seed": 77
+    },
+    {
+      "caption": "An image of a stop sign and yield sign",
+      "seed": 78
+    },
+    {
+      "caption": "A cat and a computer mouse on the ground",
+      "seed": 79
+    },
+    {
+      "caption": "A woman exercising a brown horse in a riding ring",
+      "seed": 80
+    },
+    {
+      "caption": "Two zebras are standing together next to the fence",
+      "seed": 81
+    },
+    {
+      "caption": "A plate of fruit sitting next to another plate of food on a table",
+      "seed": 82
+    },
+    {
+      "caption": "A man in shorts is taking a picture next to a red light",
+      "seed": 83
+    },
+    {
+      "caption": "A young man and a small boy are talking about a piece of pizza",
+      "seed": 84
+    },
+    {
+      "caption": "Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle",
+      "seed": 85
+    },
+    {
+      "caption": "Two youths wearing parka style coats, one eating and the other laughing",
+      "seed": 86
+    },
+    {
+      "caption": "Some people are standing around in a room",
+      "seed": 87
+    },
+    {
+      "caption": "A lady that is smoking something and has a large hat",
+      "seed": 88
+    },
+    {
+      "caption": "Bears lope over the ground in a dry landscape",
+      "seed": 89
+    },
+    {
+      "caption": "A woman holding food up to her mouth",
+      "seed": 90
+    },
+    {
+      "caption": "A man handing an elephant a stick in an enclosure at a zoo",
+      "seed": 91
+    },
+    {
+      "caption": "Skateboarder holding the bottom of his board in the air",
+      "seed": 92
+    },
+    {
+      "caption": "A big yellow school bus shown through the rear view of another school bus",
+      "seed": 93
+    },
+    {
+      "caption": "A cat sitting on a table next to plants and a dog outside of a sliding glass door, looking in",
+      "seed": 94
+    },
+    {
+      "caption": "Giraffes in their wood and grass zoo enclosure",
+      "seed": 95
+    },
+    {
+      "caption": "A snowboarder in a brown jacket is doing a trick",
+      "seed": 96
+    },
+    {
+      "caption": "A toilet and bathtub in a dark room with abnormal plumbing",
+      "seed": 97
+    },
+    {
+      "caption": "An assortment of fruits and vegetable all set together",
+      "seed": 98
+    },
+    {
+      "caption": "A class picture of the Goodmayes Boys' School in April of 1929",
+      "seed": 99
+    },
+    {
+      "caption": "A simple room with minimal decor and furniture",
+      "seed": 100
+    },
+    {
+      "caption": "A number of horses standing near one another",
+      "seed": 101
+    },
+    {
+      "caption": "Man throwing frisbee in a green park with trees",
+      "seed": 102
+    },
+    {
+      "caption": "A man hitting a tennis ball with a tennis racquet",
+      "seed": 103
+    },
+    {
+      "caption": "A girl with some food and drink at a table",
+      "seed": 104
+    },
+    {
+      "caption": "A bunch of items that are on a counter",
+      "seed": 105
+    },
+    {
+      "caption": "The opened laptop is sitting on the table along with other technological tools",
+      "seed": 106
+    },
+    {
+      "caption": "A comfortable hotel room featuring a big screen television",
+      "seed": 107
+    },
+    {
+      "caption": "A dog playing with something in the woods",
+      "seed": 108
+    },
+    {
+      "caption": "The person is sleeping on a park bench",
+      "seed": 109
+    },
+    {
+      "caption": "Person on tennis court preparing to return a volley",
+      "seed": 110
+    },
+    {
+      "caption": "A group of people pose for a picture at the table",
+      "seed": 111
+    },
+    {
+      "caption": "A flock of swans swims in a bay",
+      "seed": 112
+    },
+    {
+      "caption": "A large cheese pizza being served to customers",
+      "seed": 113
+    },
+    {
+      "caption": "A woman swings her tennis racket while reaching upward",
+      "seed": 114
+    },
+    {
+      "caption": "A small bathroom with a closet off to the side",
+      "seed": 115
+    },
+    {
+      "caption": "A tilted traffic pole on the island of the street with broken concrete",
+      "seed": 116
+    },
+    {
+      "caption": "A woman cooking on an old fashioned stove",
+      "seed": 117
+    },
+    {
+      "caption": "A street filled with older cars, buses and motorcycles",
+      "seed": 118
+    },
+    {
+      "caption": "A market display case filled with different colored vegetables",
+      "seed": 119
+    },
+    {
+      "caption": "A picture of a little statue in some dirt",
+      "seed": 120
+    },
+    {
+      "caption": "A man in a racing bib in his skis and a beanie",
+      "seed": 121
+    },
+    {
+      "caption": "A tall monitor is near a keyboard and a mouse",
+      "seed": 122
+    },
+    {
+      "caption": "A man on his bike with his friend riding on the back",
+      "seed": 123
+    },
+    {
+      "caption": "Rider on a horse jumping over a fence",
+      "seed": 124
+    },
+    {
+      "caption": "A vintage photo of some people sitting under an umbrella",
+      "seed": 125
+    },
+    {
+      "caption": "A very bright and shinny refurbished red truck",
+      "seed": 126
+    },
+    {
+      "caption": "A bedroom with built in television and open fireplace",
+      "seed": 127
+    },
+    {
+      "caption": "A large bus on the side of a street",
+      "seed": 128
+    },
+    {
+      "caption": "Smoggy picture of many trains in a busy train station",
+      "seed": 129
+    },
+    {
+      "caption": "Surfers ride towering waves on the open ocean",
+      "seed": 130
+    },
+    {
+      "caption": "An apple tree is shown in the middle of an orchard",
+      "seed": 131
+    },
+    {
+      "caption": "A person holding a sandwich, about to eat it",
+      "seed": 132
+    },
+    {
+      "caption": "Three giraffes walking on a gravel ground near a body of water",
+      "seed": 133
+    },
+    {
+      "caption": "A pizza served on a white plate next to empty wine glass and beer",
+      "seed": 134
+    },
+    {
+      "caption": "A black and white cat drinks water from a sink faucet",
+      "seed": 135
+    },
+    {
+      "caption": "A man standing next to a horse in the woods",
+      "seed": 136
+    },
+    {
+      "caption": "Two elephants are in the middle of a circus ring",
+      "seed": 137
+    },
+    {
+      "caption": "A motorcycle parked next to a green tent in a field",
+      "seed": 138
+    },
+    {
+      "caption": "A shirtless man walking a bike down a rural street",
+      "seed": 139
+    },
+    {
+      "caption": "A young boy and an elderly man taking a pony out for a walk",
+      "seed": 140
+    },
+    {
+      "caption": "Man surfing a wave on a dull day",
+      "seed": 141
+    }
+  ]
+}
