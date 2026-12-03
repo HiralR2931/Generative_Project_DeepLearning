@@ -24,3 +24,4 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+!outputs/milestone3/
