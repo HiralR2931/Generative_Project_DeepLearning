@@ -229,15 +229,18 @@ def plot_fid_vs_n(real_df, gen_df, path=None, n_mark: int = 100):
     import matplotlib.pyplot as plt
 
     fig, axes = plt.subplots(1, 2, figsize=(10.5, 3.9))
-    series = [(gen_df, "SD 1.5 baseline (generated)", "#4C72B0"), (real_df, "Real COCO images (floor)", "#DD8452")]
+    # Label offsets: generated above its point, real floor below, so the two N = 100 labels do not overlap.
+    series = [(gen_df, "SD 1.5 baseline (generated)", "#4C72B0", (6, 6)),
+              (real_df, "Real COCO images (floor)", "#DD8452", (6, -13))]
     for ax, metric, ylabel in [(axes[0], "FID", "FID (lower is better)"), (axes[1], "KID", "KID × 10³ (unbiased)")]:
-        for df, label, color in series:
+        for df, label, color, offset in series:
             g = df.groupby("n")[metric].agg(["mean", "std"]).fillna(0.0)
             ax.errorbar(g.index, g["mean"], yerr=g["std"], marker="o", ms=4, capsize=3, color=color, label=label)
             if metric == "FID":
                 for n, v in g["mean"].items():
                     if n in (n_mark, g.index.max()):
-                        ax.annotate(f"{v:.0f}", (n, v), textcoords="offset points", xytext=(5, 5), fontsize=8, color=color)
+                        ax.annotate(f"{v:.0f}", (n, v), textcoords="offset points", fontsize=8, color=color,
+                                    xytext=offset if n == n_mark else (5, 5))
         ax.axvline(n_mark, color="gray", ls=":", lw=1)
         ax.set_xscale("log")
         ax.set_xticks(sorted(set(real_df.n) | set(gen_df.n)))
@@ -280,13 +283,15 @@ def plot_uncertainty(disjoint_df, paired: dict, labels: dict, path=None):
             p = paired[n]
             ax.errorbar(p[key], y, xerr=[[p[key] - p[key + "_lo"]], [p[key + "_hi"] - p[key]]],
                         fmt="o", color="#4C72B0", capsize=4)
-            ax.annotate(f"{p[key]:+.1f} [{p[key + '_lo']:+.1f}, {p[key + '_hi']:+.1f}]", (p[key], y),
-                        textcoords="offset points", xytext=(0, 7), ha="center", fontsize=8)
+            fmt = "+.2f" if key == "dCLIP" else "+.1f"   # CLIP bounds such as +0.04 would round to +0.0
+            ax.annotate(f"{p[key]:{fmt}} [{p[key + '_lo']:{fmt}}, {p[key + '_hi']:{fmt}}]", (p[key], y),
+                        textcoords="offset points", xytext=(0, 7), ha="center", fontsize=8,
+                        bbox=dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.85))
         ax.axvline(0, color="black", lw=0.8)
         ax.set_yticks(range(len(shown)), [labels.get(n, n) for n in shown])
         ax.set_ylim(-0.6, len(shown) - 0.4)
         ax.set_xlabel(xlabel)
-        ax.margins(x=0.2)
+        ax.margins(x=0.3)
         ax.grid(alpha=0.25, axis="x")
         hidden = [n for n in names if n not in shown]
         if hidden:
