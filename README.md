@@ -25,6 +25,7 @@ Generative_Project_DeepLearning/
 │   ├── 03_milestone2_generation.ipynb   # M2: explicit denoising loop, guidance + noise-schedule sweeps
 │   ├── 04_milestone3_evaluation.ipynb   # M3: FID, IS, CLIP; guidance, sampler and embedding sensitivity
 │   ├── 05_m3_model_comparison.ipynb     # M3: SD 1.5 vs SD 2.1-base on the same prompts and seeds
+│   ├── 06_m3_sample_size.ipynb          # M3: is 100 generated / 5,000 real enough? FID/KID vs N, paired intervals
 │   └── extra/
 │       └── COCO_2017_Milestone_1.ipynb  # Colab (T4) run with 5 handwritten prompts
 ├── src/
@@ -33,14 +34,16 @@ Generative_Project_DeepLearning/
 │   ├── embeddings.py    # CLIP text/image encoder, retrieval check
 │   ├── generate.py      # Stable Diffusion pipeline, schedulers, run logging
 │   ├── denoise.py       # explicit denoising loop: CLIP → U-Net → CFG → scheduler → VAE
-│   └── sweeps.py        # M2 sweeps, generation log, CLIP score, figures
+│   ├── sweeps.py        # M2 sweeps, generation log, CLIP score, figures
+│   └── sample_size.py   # M3: FID/KID/IS from cached Inception features, real-image floor, paired bootstrap
 ├── scripts/
 │   └── download_coco.sh # COCO val2017 images + captions
 ├── outputs/samples/     # generated images + JSON logs (committed)
 │   └── teammate_run/    # handwritten-prompt images (seeds 2027–2031) + test_runs.csv
 ├── outputs/milestone2/  # M2: 150 images, generation_log.csv, summary.csv, run_info.json, figures/
 ├── outputs/milestone3/  # M3: metrics.csv, per_image.csv, sensitivity plots and galleries
-│   └── model_comparison/ # SD 1.5 vs SD 2.1-base: metrics, paired CLIP test, figures, 12 samples per model
+│   ├── model_comparison/ # SD 1.5 vs SD 2.1-base: metrics, paired CLIP test, figures, 12 samples per model
+│   └── sample_size/      # notebook 06: real-image floor, FID/KID vs N, disjoint caption sets, paired intervals
 ├── milestone1/          # exported 5k caption pairs (CSV/JSONL) + 5 sample CLIP embeddings
 ├── Data/                # downloaded + processed data (git-ignored)
 └── requirements.txt
@@ -90,8 +93,9 @@ Open the notebook in Colab, set *Runtime → T4 GPU* and run all cells (about 30
 |---|---|---|
 | FID, IS, CLIP; guidance, sampler and embedding sensitivity; qualitative review | `04_milestone3_evaluation.ipynb` | `outputs/milestone3/metrics.csv`, `per_image.csv`, `qualitative_review_formal_100.csv`, plots, galleries |
 | Model comparison: SD 1.5 vs SD 2.1-base | `05_m3_model_comparison.ipynb` | `outputs/milestone3/model_comparison/` |
+| Sample size: is 100 generated / 5,000 real enough? | `06_m3_sample_size.ipynb` | `outputs/milestone3/sample_size/` |
 
-Both notebooks use the same 100 COCO captions (`outputs/milestone3/prompts.csv`, one seed per caption: 42–141) and the same 5,000 real COCO images as the FID reference. Open in Colab with *Runtime → T4 GPU* and run all; notebook 05 takes about 30–40 minutes and downloads `m3_model_comparison_results.zip` (unzip into `outputs/milestone3/model_comparison/`).
+All three notebooks use the same 100 COCO captions (`outputs/milestone3/prompts.csv`, one seed per caption: 42–141) and the same 5,000 real COCO images as the FID reference; notebook 06 adds 400 more baseline captions (`sample_size/prompts_baseline.csv`, seeds 42–541). Open in Colab with *Runtime → T4 GPU* and run all; notebook 05 takes about 30–40 minutes and downloads `m3_model_comparison_results.zip` (unzip into `outputs/milestone3/model_comparison/`). Notebook 06 takes about 80 minutes, saves images and features to Google Drive so a disconnected run can resume, and downloads `m3_sample_size_results.zip` (unzip into `outputs/milestone3/sample_size/`).
 
 **Model comparison** (DPM++, 30 steps, w = 7.5, 512 × 512, 100 images per model):
 
@@ -105,6 +109,17 @@ Both notebooks use the same 100 COCO captions (`outputs/milestone3/prompts.csv`,
 - **Paired CLIP:** SD 2.1-base wins on 51 of 100 captions; the mean difference is +0.33 with a 95% bootstrap interval of [−0.18, +0.88], which includes zero, so neither model is better at prompt alignment on this sample.
 - **Caveats:** CLIP score uses ViT-L/14, which is SD 1.5's own text encoder and may favour it slightly. SD 2.1-base ships without a safety checker, so its 0 blank images reflect the pipeline, not image quality. 100 images per model gives a biased FID, so small FID gaps are not meaningful.
 - SD 2.1-base is loaded from `sd2-community/stable-diffusion-2-1-base`, a mirror of `stabilityai/stable-diffusion-2-1-base`, which is no longer available on Hugging Face.
+
+**Sample size** (notebook 06; same captions, seeds and settings as notebook 04, which it reproduces to three decimals):
+
+| N images | FID of real COCO images (floor) | FID of SD 1.5 baseline | KID × 10³ real | KID × 10³ baseline |
+|---|---|---|---|---|
+| 100 | 180.0 ± 4.4 | 178.8 ± 2.9 | 0.0 ± 0.5 | 4.7 ± 0.9 |
+| 500 | 72.9 ± 0.7 | 80.8 | 0.0 ± 0.1 | 5.1 |
+
+- **At N = 100, FID is mostly small-sample bias.** 100 real images held out from the 5,000 get the same FID as the generated baseline, so absolute FID values here cannot be compared with published ones. KID, which is unbiased, separates generated from real images at every N.
+- **Which differences are real.** FID moves 177.4–185.3 across five disjoint sets of 100 captions for the same model. Paired bootstrap intervals over captions confirm only w = 1 (+22.6 [+11.6, +33.6]) and mean-token (+256.8) as FID differences; all other notebook 04 FID gaps (0.6–4.8) are within noise (±7.6). Paired CLIP intervals resolve differences of about 0.5 (results in `sample_size/nb04_differences.csv`).
+- **IS is capped by the split size:** 10 splits of 10 images cannot exceed 10; the same 100 images give 22.7 as one split.
 
 ## Data processing
 
