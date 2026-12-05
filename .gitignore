@@ -11,8 +11,9 @@ Data/
 
 # Outputs / generated images
 outputs/*
-!outputs/samples/
+!outputs/milestone1/
 !outputs/milestone2/
+!outputs/milestone3/
 
 # Python
 __pycache__/

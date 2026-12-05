@@ -38,13 +38,14 @@ Generative_Project_DeepLearning/
 │   └── sample_size.py   # M3: FID/KID/IS from cached Inception features, real-image floor, paired bootstrap
 ├── scripts/
 │   └── download_coco.sh # COCO val2017 images + captions
-├── outputs/samples/     # generated images + JSON logs (committed)
-│   └── teammate_run/    # handwritten-prompt images (seeds 2027–2031) + test_runs.csv
+├── outputs/milestone1/  # M1: exported 5k caption pairs (CSV/JSONL) + 5 sample CLIP embeddings
+│   └── samples/         # baseline images + JSON logs, guidance preview
+│       ├── handwritten/   # 5 handwritten prompts (seeds 2027–2031) + handwritten_log.json
+│       └── teammate_run/  # handwritten-prompt images (seeds 2027–2031) + test_runs.csv
 ├── outputs/milestone2/  # M2: 150 images, generation_log.csv, summary.csv, run_info.json, figures/
 ├── outputs/milestone3/  # M3: metrics.csv, per_image.csv, sensitivity plots and galleries
 │   ├── model_comparison/ # SD 1.5 vs SD 2.1-base: metrics, paired CLIP test, figures, 12 samples per model
 │   └── sample_size/      # notebook 06: real-image floor, FID/KID vs N, disjoint caption sets, paired intervals
-├── milestone1/          # exported 5k caption pairs (CSV/JSONL) + 5 sample CLIP embeddings
 ├── Data/                # downloaded + processed data (git-ignored)
 └── requirements.txt
 ```
@@ -70,8 +71,8 @@ jupyter lab
 | Step | Notebook | Output |
 |---|---|---|
 | 1. Data + embeddings | `01_data_and_embeddings.ipynb` | `Data/processed/pairs_*.json`, `images_512/`, `clip_text_*.pt` |
-| 2. Baseline samples | `02_baseline_samples.ipynb` | `outputs/samples/baseline_*.png`, `baseline_log.json`, `guidance_preview.png` |
-| Extra: handwritten prompts | `extra/COCO_2017_Milestone_1.ipynb` | `outputs/samples/teammate_run/prompt_*.png`, `test_runs.csv` |
+| 2. Baseline samples | `02_baseline_samples.ipynb` | `outputs/milestone1/samples/baseline_*.png`, `baseline_log.json`, `guidance_preview.png` |
+| Extra: handwritten prompts | `extra/COCO_2017_Milestone_1.ipynb` | `outputs/milestone1/samples/teammate_run/prompt_*.png`, `test_runs.csv` |
 
 Run steps 1 and 2 in order; notebook 02 reads the embeddings cached by notebook 01. All randomness uses `SEED = 42` (see `src/config.py`). The extra notebook is self-contained and uses seeds 2027–2031.
 
@@ -81,7 +82,7 @@ Run steps 1 and 2 in order; notebook 02 reads the embeddings cached by notebook 
 |---|---|---|
 | Integration check, baseline, guidance + noise-schedule sweeps, CLIP score | `03_milestone2_generation.ipynb` | `outputs/milestone2/images/`, `generation_log.csv`, `summary.csv`, `run_info.json`, `figures/` |
 
-Open the notebook in Colab, set *Runtime → T4 GPU* and run all cells (about 30–40 minutes for ≈150 images). It is self-contained: no COCO download is needed, because the 10 prompts are the 5 COCO captions in `outputs/samples/baseline_log.json` and the 5 handwritten prompts in `src/config.py` (seeds 42–46 and 2027–2031). All sweep values are in the `[settings]` cell; the last cell downloads `milestone2_outputs.zip` (unzip it into `outputs/`).
+Open the notebook in Colab, set *Runtime → T4 GPU* and run all cells (about 30–40 minutes for ≈150 images). It is self-contained: no COCO download is needed, because the 10 prompts are the 5 COCO captions in `outputs/milestone1/samples/baseline_log.json` and the 5 handwritten prompts in `src/config.py` (seeds 42–46 and 2027–2031). All sweep values are in the `[settings]` cell; the last cell downloads `milestone2_outputs.zip` (unzip it into `outputs/`).
 
 - **Integration:** `src/denoise.py` writes the denoising loop out by hand (CLIP → U-Net cross-attention → classifier-free guidance → scheduler → VAE) and reproduces the pipeline's image exactly (mean pixel difference 0.00 / 255).
 - **Sweeps** (one setting changed at a time from DPM-Solver++, 30 steps, w = 7.5): guidance w = 1, 3, 5, 7.5, 10, 15, 20; sampler DDPM, DDIM, PNDM, DPM++; timestep spacing leading, linspace, trailing; steps 10, 25, 30, 50.
