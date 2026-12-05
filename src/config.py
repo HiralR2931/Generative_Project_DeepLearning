@@ -8,7 +8,7 @@ DATA_DIR = ROOT / "Data"
 RAW_DIR = DATA_DIR / "raw"
 PROC_DIR = DATA_DIR / "processed"
 OUT_DIR = ROOT / "outputs"
-SAMPLES_DIR = OUT_DIR / "samples"
+SAMPLES_DIR = OUT_DIR / "milestone1" / "samples"
 
 # COCO 2017 validation split
 COCO_IMAGES = RAW_DIR / "val2017"
