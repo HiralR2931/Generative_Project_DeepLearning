@@ -6,6 +6,9 @@ We build a text-to-image pipeline that conditions **Stable Diffusion 1.5** on **
 then study how guidance scale, sampling steps and noise schedulers affect image quality (FID, IS) and
 prompt alignment (CLIP score). Dataset: **MS-COCO 2017 val** (5,000 images, ~25,000 captions).
 
+**Final report:** [`report/From_Words_to_Worlds_IEEE_Report.pdf`](report/From_Words_to_Worlds_IEEE_Report.pdf) ·
+**Live demo:** [`notebooks/07_live_demo.ipynb`](notebooks/07_live_demo.ipynb) (Gradio UI on a free Colab T4)
+
 ```
 caption ──► CLIP tokenizer ──► CLIP text encoder ──► (77 × 768) embedding
                                                           │ cross-attention
@@ -26,8 +29,10 @@ Generative_Project_DeepLearning/
 │   ├── 04_milestone3_evaluation.ipynb   # M3: FID, IS, CLIP; guidance, sampler and embedding sensitivity
 │   ├── 05_m3_model_comparison.ipynb     # M3: SD 1.5 vs SD 2.1-base on the same prompts and seeds
 │   ├── 06_m3_sample_size.ipynb          # M3: is 100 generated / 5,000 real enough? FID/KID vs N, paired intervals
+│   ├── 07_live_demo.ipynb               # M4: Gradio live demo (best of 4 by CLIP, guidance 1 · 7.5 · 15)
 │   └── extra/
 │       └── COCO_2017_Milestone_1.ipynb  # Colab (T4) run with 5 handwritten prompts
+├── report/              # M4: final IEEE report (PDF)
 ├── src/
 │   ├── config.py        # all paths, model IDs and default settings
 │   ├── data.py          # caption cleaning, pairing, image resize/crop
@@ -122,6 +127,35 @@ All three notebooks use the same 100 COCO captions (`outputs/milestone3/prompts.
 - **Which differences are real.** FID moves 177.4–185.3 across five disjoint sets of 100 captions for the same model. Paired bootstrap intervals over captions confirm only w = 1 (+22.6 [+11.6, +33.6]) and mean-token (+256.8) as FID differences; all other notebook 04 FID gaps (0.6–4.8) are within noise (±7.6). Paired CLIP intervals resolve differences of about 0.5 (results in `sample_size/nb04_differences.csv`).
 - **IS is capped by the split size:** 10 splits of 10 images cannot exceed 10; the same 100 images give 22.7 as one split.
 
+## Milestone 4: final report and live demo
+
+**Final report:** [`report/From_Words_to_Worlds_IEEE_Report.pdf`](report/From_Words_to_Worlds_IEEE_Report.pdf) (IEEE format, 7 pages).
+Table I lists every evaluation score, Figs. 2–3 show the guidance sweep and the curated gallery (with failure cases),
+and Section VI covers the ethical considerations. Main findings:
+
+- **Baseline** (DPM-Solver++, 30 steps, w = 7.5): FID 179.1, KID × 10³ 5.07, IS 6.47 and CLIP 25.94 (real COCO pairs: 25.4). It is the only setting rated 8/8 by the rubric.
+- **Guidance is necessary but saturates:** w = 1 costs 22.6 FID and 3.56 CLIP points; w ≥ 10 adds at most 0.6 CLIP points while images become oversaturated.
+- **Per-token text embeddings are essential:** averaging the 77 token states (mean-token) gives FID 435.9 and CLIP 14.24.
+- **The samplers and SD 2.1-base are statistically tied** with the baseline.
+- **At 100 images FID is mostly small-sample bias,** so the report adds KID, paired bootstrap intervals and a real-image floor.
+
+**Live demo:**
+
+| Step | Notebook | Output |
+|---|---|---|
+| Live demo UI (Gradio) | `07_live_demo.ipynb` | a public `gradio.live` link; nothing is saved |
+
+Open the notebook in Colab, set *Runtime → T4 GPU* and run all (about 5 minutes: install, model loading and a warm-up run).
+Cell 3 prints a `https://….gradio.live` link; open it in a new tab and keep the Colab tab open, because the link stops working
+when the runtime stops. The notebook is self-contained: it installs its own library versions (diffusers ≥ 0.39,
+transformers 5, Gradio 6) instead of `requirements.txt` and needs no COCO data.
+
+- **Generate best match:** the baseline settings (SD 1.5, DPM-Solver++, 30 steps, w = 7.5, 512 × 512) on four consecutive seeds (42–45 by default). Each image is scored with CLIP ViT-L/14, as in Milestone 3, and the highest-scoring one is shown. Four images take about 17 s on a T4.
+- **Guidance 1 · 7.5 · 15:** the same prompt and seed with only w changed (plain Milestone 3 settings, no negative prompt), to show alignment rising and realism falling.
+- **Settings:** number of candidates (1–4), w (1–20), seed, and a negative prompt with a detail phrase (on by default).
+- **Example prompts:** prompts that work well, and known weak spots (counting, written text, left/right, unusual combinations).
+- Demo scores are not directly comparable with Table I: the best of four is optimistic, and the negative prompt changes the images. For one plain baseline image, set Candidates to 1 and untick the negative prompt.
+
 ## Data processing
 
 - **Captions:** whitespace cleaned, captions under 5 words dropped, duplicates removed. One random caption per image is the prompt; all captions are kept as references.
@@ -133,7 +167,7 @@ All three notebooks use the same 100 COCO captions (`outputs/milestone3/prompts.
 - [x] **M1 — Setup & data (weeks 1–2):** repo, preprocessing, text→embedding notebook, 5 sample runs, proposal
 - [x] **M2 — Model integration (weeks 3–4):** guidance + scheduler + steps sweeps, early samples
 - [x] **M3 — Evaluation (week 5):** FID, IS, CLIP score, sensitivity plots, SD 1.5 vs SD 2.1-base comparison
-- [ ] **M4 — Final (by Dec 13):** report, gallery, slides, demo
+- [x] **M4 — Final (Dec 13):** IEEE report (`report/`), curated gallery (report Fig. 3), slides, Gradio live demo (`notebooks/07_live_demo.ipynb`)
 
 
 ## Data and model licenses
